@@ -1,0 +1,102 @@
+{
+  "method": "sum over JS files loaded by each HTML entry, gzip level 9, brotli quality 11, NO_PROFILING=1 build",
+  "entries": {
+    "rq": {
+      "files": [
+        {
+          "file": "assets/rq-Bh8RWXvt.js",
+          "raw": 34634,
+          "gzip": 10329,
+          "brotli": 9423
+        },
+        {
+          "file": "assets/readTextStream-BrOecXl3.js",
+          "raw": 226688,
+          "gzip": 70997,
+          "brotli": 61244
+        }
+      ],
+      "raw": 261322,
+      "gzip": 81326,
+      "brotli": 70667,
+      "concatenatedRawCheck": 261322
+    },
+    "swr": {
+      "files": [
+        {
+          "file": "assets/swr-Bn0ALM4a.js",
+          "raw": 14282,
+          "gzip": 6230,
+          "brotli": 5676
+        },
+        {
+          "file": "assets/readTextStream-BrOecXl3.js",
+          "raw": 226688,
+          "gzip": 70997,
+          "brotli": 61244
+        }
+      ],
+      "raw": 240970,
+      "gzip": 77227,
+      "brotli": 66920,
+      "concatenatedRawCheck": 240970
+    },
+    "rtk": {
+      "files": [
+        {
+          "file": "assets/rtk-C_mGieHP.js",
+          "raw": 86812,
+          "gzip": 28324,
+          "brotli": 25691
+        },
+        {
+          "file": "assets/readTextStream-BrOecXl3.js",
+          "raw": 226688,
+          "gzip": 70997,
+          "brotli": 61244
+        }
+      ],
+      "raw": 313500,
+      "gzip": 99321,
+      "brotli": 86935,
+      "concatenatedRawCheck": 313500
+    },
+    "baseline": {
+      "files": [
+        {
+          "file": "assets/baseline-BA13Sa8b.js",
+          "raw": 516,
+          "gzip": 359,
+          "brotli": 303
+        },
+        {
+          "file": "assets/readTextStream-BrOecXl3.js",
+          "raw": 226688,
+          "gzip": 70997,
+          "brotli": 61244
+        }
+      ],
+      "raw": 227204,
+      "gzip": 71356,
+      "brotli": 61547,
+      "concatenatedRawCheck": 227204
+    }
+  },
+  "vsBaseline": {
+    "rq": {
+      "raw": 34118,
+      "gzip": 9970,
+      "brotli": 9120
+    },
+    "swr": {
+      "raw": 13766,
+      "gzip": 5871,
+      "brotli": 5373
+    },
+    "rtk": {
+      "raw": 86296,
+      "gzip": 27965,
+      "brotli": 25388
+    }
+  }
+}

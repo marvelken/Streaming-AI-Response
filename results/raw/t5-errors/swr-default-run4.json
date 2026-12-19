@@ -1,0 +1,106 @@
+{
+  "suite": "t5-errors",
+  "name": "swr-default-run4",
+  "savedAt": "2026-12-19T12:40:40.623Z",
+  "lib": "swr",
+  "config": "default",
+  "run": 4,
+  "observeMs": 25000,
+  "errorAfter": 40,
+  "finalShows": "error + partial text",
+  "finalLength": 252,
+  "finalError": "Error: network error",
+  "everShowedError": true,
+  "everShowedPartial": true,
+  "modelCalls": 1,
+  "retriesByClient": 0,
+  "httpRequests": 1,
+  "modelCallsErrored": 1,
+  "callStartTimesMs": [
+    0
+  ],
+  "stateChanges": [
+    {
+      "t": 8,
+      "state": "empty",
+      "len": 0,
+      "error": null
+    },
+    {
+      "t": 111,
+      "state": "partial",
+      "len": 22,
+      "error": null
+    },
+    {
+      "t": 218,
+      "state": "partial",
+      "len": 40,
+      "error": null
+    },
+    {
+      "t": 327,
+      "state": "partial",
+      "len": 61,
+      "error": null
+    },
+    {
+      "t": 433,
+      "state": "partial",
+      "len": 87,
+      "error": null
+    },
+    {
+      "t": 541,
+      "state": "partial",
+      "len": 107,
+      "error": null
+    },
+    {
+      "t": 648,
+      "state": "partial",
+      "len": 129,
+      "error": null
+    },
+    {
+      "t": 756,
+      "state": "partial",
+      "len": 159,
+      "error": null
+    },
+    {
+      "t": 864,
+      "state": "partial",
+      "len": 191,
+      "error": null
+    },
+    {
+      "t": 973,
+      "state": "partial",
+      "len": 219,
+      "error": null
+    },
+    {
+      "t": 1082,
+      "state": "partial",
+      "len": 244,
+      "error": null
+    },
+    {
+      "t": 1189,
+      "state": "partial",
+      "len": 252,
+      "error": "Error: network error"
+    }
+  ],
+  "appErrors": [
+    {
+      "panel": 0,
+      "t": 1195.5999999642372,
+      "message": "network error"
+    }
+  ],
+  "consoleErrors": [
+    "Failed to load resource: net::ERR_INCOMPLETE_CHUNKED_ENCODING"
+  ]
+}

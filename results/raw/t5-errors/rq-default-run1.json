@@ -1,0 +1,310 @@
+{
+  "suite": "t5-errors",
+  "name": "rq-default-run1",
+  "savedAt": "2026-12-19T12:35:12.946Z",
+  "lib": "rq",
+  "config": "default",
+  "run": 1,
+  "observeMs": 25000,
+  "errorAfter": 40,
+  "finalShows": "error + partial text",
+  "finalLength": 252,
+  "finalError": "Error: network error",
+  "everShowedError": true,
+  "everShowedPartial": true,
+  "modelCalls": 4,
+  "retriesByClient": 3,
+  "httpRequests": 4,
+  "modelCallsErrored": 4,
+  "callStartTimesMs": [
+    0,
+    2164,
+    5312,
+    10461
+  ],
+  "stateChanges": [
+    {
+      "t": 30,
+      "state": "empty",
+      "len": 0,
+      "error": null
+    },
+    {
+      "t": 137,
+      "state": "partial",
+      "len": 22,
+      "error": null
+    },
+    {
+      "t": 247,
+      "state": "partial",
+      "len": 45,
+      "error": null
+    },
+    {
+      "t": 357,
+      "state": "partial",
+      "len": 68,
+      "error": null
+    },
+    {
+      "t": 470,
+      "state": "partial",
+      "len": 91,
+      "error": null
+    },
+    {
+      "t": 579,
+      "state": "partial",
+      "len": 114,
+      "error": null
+    },
+    {
+      "t": 686,
+      "state": "partial",
+      "len": 140,
+      "error": null
+    },
+    {
+      "t": 796,
+      "state": "partial",
+      "len": 163,
+      "error": null
+    },
+    {
+      "t": 904,
+      "state": "partial",
+      "len": 201,
+      "error": null
+    },
+    {
+      "t": 1013,
+      "state": "partial",
+      "len": 223,
+      "error": null
+    },
+    {
+      "t": 1124,
+      "state": "partial",
+      "len": 252,
+      "error": null
+    },
+    {
+      "t": 2224,
+      "state": "partial",
+      "len": 9,
+      "error": null
+    },
+    {
+      "t": 2333,
+      "state": "partial",
+      "len": 32,
+      "error": null
+    },
+    {
+      "t": 2442,
+      "state": "partial",
+      "len": 53,
+      "error": null
+    },
+    {
+      "t": 2553,
+      "state": "partial",
+      "len": 78,
+      "error": null
+    },
+    {
+      "t": 2661,
+      "state": "partial",
+      "len": 94,
+      "error": null
+    },
+    {
+      "t": 2769,
+      "state": "partial",
+      "len": 119,
+      "error": null
+    },
+    {
+      "t": 2878,
+      "state": "partial",
+      "len": 140,
+      "error": null
+    },
+    {
+      "t": 2986,
+      "state": "partial",
+      "len": 171,
+      "error": null
+    },
+    {
+      "t": 3093,
+      "state": "partial",
+      "len": 205,
+      "error": null
+    },
+    {
+      "t": 3199,
+      "state": "partial",
+      "len": 233,
+      "error": null
+    },
+    {
+      "t": 3307,
+      "state": "partial",
+      "len": 252,
+      "error": null
+    },
+    {
+      "t": 5362,
+      "state": "empty",
+      "len": 0,
+      "error": null
+    },
+    {
+      "t": 5470,
+      "state": "partial",
+      "len": 30,
+      "error": null
+    },
+    {
+      "t": 5577,
+      "state": "partial",
+      "len": 53,
+      "error": null
+    },
+    {
+      "t": 5686,
+      "state": "partial",
+      "len": 75,
+      "error": null
+    },
+    {
+      "t": 5792,
+      "state": "partial",
+      "len": 91,
+      "error": null
+    },
+    {
+      "t": 5901,
+      "state": "partial",
+      "len": 114,
+      "error": null
+    },
+    {
+      "t": 6009,
+      "state": "partial",
+      "len": 140,
+      "error": null
+    },
+    {
+      "t": 6117,
+      "state": "partial",
+      "len": 163,
+      "error": null
+    },
+    {
+      "t": 6227,
+      "state": "partial",
+      "len": 201,
+      "error": null
+    },
+    {
+      "t": 6337,
+      "state": "partial",
+      "len": 223,
+      "error": null
+    },
+    {
+      "t": 6449,
+      "state": "partial",
+      "len": 252,
+      "error": null
+    },
+    {
+      "t": 10489,
+      "state": "empty",
+      "len": 0,
+      "error": null
+    },
+    {
+      "t": 10599,
+      "state": "partial",
+      "len": 22,
+      "error": null
+    },
+    {
+      "t": 10708,
+      "state": "partial",
+      "len": 45,
+      "error": null
+    },
+    {
+      "t": 10815,
+      "state": "partial",
+      "len": 68,
+      "error": null
+    },
+    {
+      "t": 10925,
+      "state": "partial",
+      "len": 87,
+      "error": null
+    },
+    {
+      "t": 11034,
+      "state": "partial",
+      "len": 114,
+      "error": null
+    },
+    {
+      "t": 11143,
+      "state": "partial",
+      "len": 129,
+      "error": null
+    },
+    {
+      "t": 11251,
+      "state": "partial",
+      "len": 159,
+      "error": null
+    },
+    {
+      "t": 11364,
+      "state": "partial",
+      "len": 191,
+      "error": null
+    },
+    {
+      "t": 11472,
+      "state": "partial",
+      "len": 223,
+      "error": null
+    },
+    {
+      "t": 11580,
+      "state": "partial",
+      "len": 252,
+      "error": null
+    },
+    {
+      "t": 11687,
+      "state": "partial",
+      "len": 252,
+      "error": "Error: network error"
+    }
+  ],
+  "appErrors": [
+    {
+      "panel": 0,
+      "t": 11677.100000023842,
+      "message": "network error"
+    }
+  ],
+  "consoleErrors": [
+    "Failed to load resource: net::ERR_INCOMPLETE_CHUNKED_ENCODING",
+    "Failed to load resource: net::ERR_INCOMPLETE_CHUNKED_ENCODING",
+    "Failed to load resource: net::ERR_INCOMPLETE_CHUNKED_ENCODING",
+    "Failed to load resource: net::ERR_INCOMPLETE_CHUNKED_ENCODING"
+  ]
+}

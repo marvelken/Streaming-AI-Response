@@ -1,0 +1,58 @@
+{
+  "suite": "t3-double",
+  "name": "rtk-cached-run2",
+  "savedAt": "2026-12-19T12:20:44.874Z",
+  "lib": "rtk",
+  "config": "cached",
+  "run": 2,
+  "settled": {
+    "reason": "full-text",
+    "waitedMs": 3251
+  },
+  "mode": "mock",
+  "panels": 2,
+  "bothPanelsSameText": true,
+  "panelStates": [
+    "full",
+    "full"
+  ],
+  "panelLengths": [
+    770,
+    770
+  ],
+  "profilerCommits": 246,
+  "httpRequests": 1,
+  "modelCalls": 1,
+  "serverCalls": [
+    {
+      "n": 1,
+      "ticketId": "T-1001",
+      "startedAt": 117567,
+      "outcome": "completed",
+      "chunks": 120,
+      "chunksAfterAbort": 0,
+      "firstChunkMs": 55,
+      "endedAt": 120856
+    }
+  ],
+  "usage": [
+    {
+      "ticketId": "T-1001",
+      "at": 120857,
+      "totalUsage": {
+        "inputTokens": 0,
+        "inputTokenDetails": {
+          "noCacheTokens": 0,
+          "cacheReadTokens": 0,
+          "cacheWriteTokens": 0
+        },
+        "outputTokens": 120,
+        "outputTokenDetails": {
+          "textTokens": 120,
+          "reasoningTokens": 0
+        },
+        "totalTokens": 120
+      }
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+
+Running 35 tests using 1 worker
+
+  ✓   1 tests/t1-smoothness.spec.ts:6:5 › t1 smoothness rq default run 1 (3.9s)
+  ✓   2 tests/t1-smoothness.spec.ts:6:5 › t1 smoothness rq default run 2 (3.7s)
+  ✓   3 tests/t1-smoothness.spec.ts:6:5 › t1 smoothness rq default run 3 (3.7s)
+  ✓   4 tests/t1-smoothness.spec.ts:6:5 › t1 smoothness rq default run 4 (3.7s)
+  ✓   5 tests/t1-smoothness.spec.ts:6:5 › t1 smoothness rq default run 5 (3.8s)
+  ✓   6 tests/t1-smoothness.spec.ts:6:5 › t1 smoothness rq cached run 1 (3.7s)
+  ✓   7 tests/t1-smoothness.spec.ts:6:5 › t1 smoothness rq cached run 2 (3.7s)
+  ✓   8 tests/t1-smoothness.spec.ts:6:5 › t1 smoothness rq cached run 3 (3.7s)
+  ✓   9 tests/t1-smoothness.spec.ts:6:5 › t1 smoothness rq cached run 4 (3.7s)
+  ✓  10 tests/t1-smoothness.spec.ts:6:5 › t1 smoothness rq cached run 5 (3.7s)
+  ✓  11 tests/t1-smoothness.spec.ts:6:5 › t1 smoothness swr default run 1 (3.7s)
+  ✓  12 tests/t1-smoothness.spec.ts:6:5 › t1 smoothness swr default run 2 (3.7s)
+  ✓  13 tests/t1-smoothness.spec.ts:6:5 › t1 smoothness swr default run 3 (3.7s)
+  ✓  14 tests/t1-smoothness.spec.ts:6:5 › t1 smoothness swr default run 4 (3.7s)
+  ✓  15 tests/t1-smoothness.spec.ts:6:5 › t1 smoothness swr default run 5 (3.7s)
+  ✓  16 tests/t1-smoothness.spec.ts:6:5 › t1 smoothness swr cached run 1 (3.7s)
+  ✓  17 tests/t1-smoothness.spec.ts:6:5 › t1 smoothness swr cached run 2 (3.7s)
+  ✓  18 tests/t1-smoothness.spec.ts:6:5 › t1 smoothness swr cached run 3 (3.7s)
+  ✓  19 tests/t1-smoothness.spec.ts:6:5 › t1 smoothness swr cached run 4 (3.7s)
+  ✓  20 tests/t1-smoothness.spec.ts:6:5 › t1 smoothness swr cached run 5 (3.7s)
+  ✓  21 tests/t1-smoothness.spec.ts:6:5 › t1 smoothness swr-workaround default run 1 (3.7s)
+  ✓  22 tests/t1-smoothness.spec.ts:6:5 › t1 smoothness swr-workaround default run 2 (3.7s)
+  ✓  23 tests/t1-smoothness.spec.ts:6:5 › t1 smoothness swr-workaround default run 3 (3.7s)
+  ✓  24 tests/t1-smoothness.spec.ts:6:5 › t1 smoothness swr-workaround default run 4 (3.7s)
+  ✓  25 tests/t1-smoothness.spec.ts:6:5 › t1 smoothness swr-workaround default run 5 (3.7s)
+  ✓  26 tests/t1-smoothness.spec.ts:6:5 › t1 smoothness rtk default run 1 (3.7s)
+  ✓  27 tests/t1-smoothness.spec.ts:6:5 › t1 smoothness rtk default run 2 (3.7s)
+  ✓  28 tests/t1-smoothness.spec.ts:6:5 › t1 smoothness rtk default run 3 (3.7s)
+  ✓  29 tests/t1-smoothness.spec.ts:6:5 › t1 smoothness rtk default run 4 (3.7s)
+  ✓  30 tests/t1-smoothness.spec.ts:6:5 › t1 smoothness rtk default run 5 (3.7s)
+  ✓  31 tests/t1-smoothness.spec.ts:6:5 › t1 smoothness rtk cached run 1 (3.7s)
+  ✓  32 tests/t1-smoothness.spec.ts:6:5 › t1 smoothness rtk cached run 2 (3.7s)
+  ✓  33 tests/t1-smoothness.spec.ts:6:5 › t1 smoothness rtk cached run 3 (3.7s)
+  ✓  34 tests/t1-smoothness.spec.ts:6:5 › t1 smoothness rtk cached run 4 (3.7s)
+  ✓  35 tests/t1-smoothness.spec.ts:6:5 › t1 smoothness rtk cached run 5 (3.7s)
+
+  35 passed (2.2m)
+
+Running 35 tests using 1 worker
+
+  ✓   1 tests/t2-cancel.spec.ts:6:5 › t2 cancel rq default run 1 (7.1s)
+  ✓   2 tests/t2-cancel.spec.ts:6:5 › t2 cancel rq default run 2 (7.0s)
+  ✓   3 tests/t2-cancel.spec.ts:6:5 › t2 cancel rq default run 3 (7.1s)
+  ✓   4 tests/t2-cancel.spec.ts:6:5 › t2 cancel rq default run 4 (7.1s)
+  ✓   5 tests/t2-cancel.spec.ts:6:5 › t2 cancel rq default run 5 (7.0s)
+  ✓   6 tests/t2-cancel.spec.ts:6:5 › t2 cancel rq cached run 1 (4.8s)
+  ✓   7 tests/t2-cancel.spec.ts:6:5 › t2 cancel rq cached run 2 (4.8s)
+  ✓   8 tests/t2-cancel.spec.ts:6:5 › t2 cancel rq cached run 3 (4.8s)
+  ✓   9 tests/t2-cancel.spec.ts:6:5 › t2 cancel rq cached run 4 (4.8s)
+  ✓  10 tests/t2-cancel.spec.ts:6:5 › t2 cancel rq cached run 5 (4.8s)
+  ✓  11 tests/t2-cancel.spec.ts:6:5 › t2 cancel swr default run 1 (8.1s)
+  ✓  12 tests/t2-cancel.spec.ts:6:5 › t2 cancel swr default run 2 (9.4s)
+  ✓  13 tests/t2-cancel.spec.ts:6:5 › t2 cancel swr default run 3 (8.0s)
+  ✓  14 tests/t2-cancel.spec.ts:6:5 › t2 cancel swr default run 4 (8.0s)
+  ✓  15 tests/t2-cancel.spec.ts:6:5 › t2 cancel swr default run 5 (8.1s)
+  ✓  16 tests/t2-cancel.spec.ts:6:5 › t2 cancel swr cached run 1 (8.1s)
+  ✓  17 tests/t2-cancel.spec.ts:6:5 › t2 cancel swr cached run 2 (8.1s)
+  ✓  18 tests/t2-cancel.spec.ts:6:5 › t2 cancel swr cached run 3 (8.1s)
+  ✓  19 tests/t2-cancel.spec.ts:6:5 › t2 cancel swr cached run 4 (8.0s)
+  ✓  20 tests/t2-cancel.spec.ts:6:5 › t2 cancel swr cached run 5 (1.8m)
+  ✓  21 tests/t2-cancel.spec.ts:6:5 › t2 cancel swr-workaround default run 1 (7.1s)
+  ✓  22 tests/t2-cancel.spec.ts:6:5 › t2 cancel swr-workaround default run 2 (7.0s)
+  ✓  23 tests/t2-cancel.spec.ts:6:5 › t2 cancel swr-workaround default run 3 (7.0s)
+  ✓  24 tests/t2-cancel.spec.ts:6:5 › t2 cancel swr-workaround default run 4 (7.1s)
+  ✓  25 tests/t2-cancel.spec.ts:6:5 › t2 cancel swr-workaround default run 5 (7.1s)
+  ✓  26 tests/t2-cancel.spec.ts:6:5 › t2 cancel rtk default run 1 (3.8s)
+  ✓  27 tests/t2-cancel.spec.ts:6:5 › t2 cancel rtk default run 2 (3.8s)
+  ✓  28 tests/t2-cancel.spec.ts:6:5 › t2 cancel rtk default run 3 (3.7s)
+  ✓  29 tests/t2-cancel.spec.ts:6:5 › t2 cancel rtk default run 4 (30.5s)
+  ✓  30 tests/t2-cancel.spec.ts:6:5 › t2 cancel rtk default run 5 (3.8s)
+  ✓  31 tests/t2-cancel.spec.ts:6:5 › t2 cancel rtk cached run 1 (3.7s)
+  ✓  32 tests/t2-cancel.spec.ts:6:5 › t2 cancel rtk cached run 2 (3.8s)
+  ✓  33 tests/t2-cancel.spec.ts:6:5 › t2 cancel rtk cached run 3 (3.8s)
+  ✓  34 tests/t2-cancel.spec.ts:6:5 › t2 cancel rtk cached run 4 (3.8s)
+  ✓  35 tests/t2-cancel.spec.ts:6:5 › t2 cancel rtk cached run 5 (3.8s)
+
+  Slow test file: tests/t2-cancel.spec.ts (5.7m)
+  Consider running tests from slow files in parallel. See: https://playwright.dev/docs/test-parallel
+  35 passed (5.7m)
+
+Running 35 tests using 1 worker
+
+  ✓   1 tests/t3-double.spec.ts:6:5 › t3 double rq default run 1 (3.7s)
+  ✓   2 tests/t3-double.spec.ts:6:5 › t3 double rq default run 2 (3.7s)
+  ✓   3 tests/t3-double.spec.ts:6:5 › t3 double rq default run 3 (3.7s)
+  ✓   4 tests/t3-double.spec.ts:6:5 › t3 double rq default run 4 (3.7s)
+  ✓   5 tests/t3-double.spec.ts:6:5 › t3 double rq default run 5 (3.7s)
+  ✓   6 tests/t3-double.spec.ts:6:5 › t3 double rq cached run 1 (4.0s)
+  ✓   7 tests/t3-double.spec.ts:6:5 › t3 double rq cached run 2 (3.7s)
+  ✓   8 tests/t3-double.spec.ts:6:5 › t3 double rq cached run 3 (3.7s)
+  ✓   9 tests/t3-double.spec.ts:6:5 › t3 double rq cached run 4 (3.7s)
+  ✓  10 tests/t3-double.spec.ts:6:5 › t3 double rq cached run 5 (3.7s)
+  ✓  11 tests/t3-double.spec.ts:6:5 › t3 double swr default run 1 (3.7s)
+  ✓  12 tests/t3-double.spec.ts:6:5 › t3 double swr default run 2 (3.7s)
+  ✓  13 tests/t3-double.spec.ts:6:5 › t3 double swr default run 3 (3.7s)
+  ✓  14 tests/t3-double.spec.ts:6:5 › t3 double swr default run 4 (3.7s)
+  ✓  15 tests/t3-double.spec.ts:6:5 › t3 double swr default run 5 (3.7s)
+  ✓  16 tests/t3-double.spec.ts:6:5 › t3 double swr cached run 1 (3.7s)
+  ✓  17 tests/t3-double.spec.ts:6:5 › t3 double swr cached run 2 (3.7s)
+  ✓  18 tests/t3-double.spec.ts:6:5 › t3 double swr cached run 3 (4.5s)
+  ✓  19 tests/t3-double.spec.ts:6:5 › t3 double swr cached run 4 (3.7s)
+  ✓  20 tests/t3-double.spec.ts:6:5 › t3 double swr cached run 5 (3.8s)
+  ✓  21 tests/t3-double.spec.ts:6:5 › t3 double swr-workaround default run 1 (3.7s)
+  ✓  22 tests/t3-double.spec.ts:6:5 › t3 double swr-workaround default run 2 (3.8s)
+  ✓  23 tests/t3-double.spec.ts:6:5 › t3 double swr-workaround default run 3 (3.7s)
+  ✓  24 tests/t3-double.spec.ts:6:5 › t3 double swr-workaround default run 4 (3.7s)
+  ✓  25 tests/t3-double.spec.ts:6:5 › t3 double swr-workaround default run 5 (3.7s)
+  ✓  26 tests/t3-double.spec.ts:6:5 › t3 double rtk default run 1 (3.7s)
+  ✓  27 tests/t3-double.spec.ts:6:5 › t3 double rtk default run 2 (3.8s)
+  ✓  28 tests/t3-double.spec.ts:6:5 › t3 double rtk default run 3 (3.7s)
+  ✓  29 tests/t3-double.spec.ts:6:5 › t3 double rtk default run 4 (3.7s)
+  ✓  30 tests/t3-double.spec.ts:6:5 › t3 double rtk default run 5 (3.7s)
+  ✓  31 tests/t3-double.spec.ts:6:5 › t3 double rtk cached run 1 (3.9s)
+  ✓  32 tests/t3-double.spec.ts:6:5 › t3 double rtk cached run 2 (3.7s)
+  ✓  33 tests/t3-double.spec.ts:6:5 › t3 double rtk cached run 3 (3.7s)
+  ✓  34 tests/t3-double.spec.ts:6:5 › t3 double rtk cached run 4 (3.7s)
+  ✓  35 tests/t3-double.spec.ts:6:5 › t3 double rtk cached run 5 (3.7s)
+
+  35 passed (2.2m)
+
+Running 35 tests using 1 worker
+
+  ✓   1 tests/t4-revisit.spec.ts:9:5 › t4-revisit-5s rq default run 1 (12.1s)
+  ✓   2 tests/t4-revisit.spec.ts:9:5 › t4-revisit-5s rq default run 2 (12.1s)
+  ✓   3 tests/t4-revisit.spec.ts:9:5 › t4-revisit-5s rq default run 3 (2.0m)
+  ✓   4 tests/t4-revisit.spec.ts:9:5 › t4-revisit-5s rq default run 4 (12.1s)
+  ✓   5 tests/t4-revisit.spec.ts:9:5 › t4-revisit-5s rq default run 5 (12.0s)
+  ✓   6 tests/t4-revisit.spec.ts:9:5 › t4-revisit-5s rq cached run 1 (8.8s)
+  ✓   7 tests/t4-revisit.spec.ts:9:5 › t4-revisit-5s rq cached run 2 (8.8s)
+  ✘   8 tests/t4-revisit.spec.ts:9:5 › t4-revisit-5s rq cached run 3 (4.2m)
+  ✓   9 tests/t4-revisit.spec.ts:9:5 › t4-revisit-5s rq cached run 4 (8.8s)
+  ✓  10 tests/t4-revisit.spec.ts:9:5 › t4-revisit-5s rq cached run 5 (8.8s)
+  ✓  11 tests/t4-revisit.spec.ts:9:5 › t4-revisit-5s swr default run 1 (8.8s)
+  ✓  12 tests/t4-revisit.spec.ts:9:5 › t4-revisit-5s swr default run 2 (8.8s)
+  ✓  13 tests/t4-revisit.spec.ts:9:5 › t4-revisit-5s swr default run 3 (8.7s)
+  ✓  14 tests/t4-revisit.spec.ts:9:5 › t4-revisit-5s swr default run 4 (8.8s)
+  ✓  15 tests/t4-revisit.spec.ts:9:5 › t4-revisit-5s swr default run 5 (8.8s)
+  ✓  16 tests/t4-revisit.spec.ts:9:5 › t4-revisit-5s swr cached run 1 (8.8s)
+  ✓  17 tests/t4-revisit.spec.ts:9:5 › t4-revisit-5s swr cached run 2 (8.8s)
+  ✓  18 tests/t4-revisit.spec.ts:9:5 › t4-revisit-5s swr cached run 3 (8.8s)
+  ✓  19 tests/t4-revisit.spec.ts:9:5 › t4-revisit-5s swr cached run 4 (8.8s)
+  ✓  20 tests/t4-revisit.spec.ts:9:5 › t4-revisit-5s swr cached run 5 (8.8s)
+  ✓  21 tests/t4-revisit.spec.ts:9:5 › t4-revisit-5s swr-workaround default run 1 (8.8s)
+  ✓  22 tests/t4-revisit.spec.ts:9:5 › t4-revisit-5s swr-workaround default run 2 (8.8s)
+  ✓  23 tests/t4-revisit.spec.ts:9:5 › t4-revisit-5s swr-workaround default run 3 (8.8s)
+  ✓  24 tests/t4-revisit.spec.ts:9:5 › t4-revisit-5s swr-workaround default run 4 (12.1s)
+  ✘  25 tests/t4-revisit.spec.ts:9:5 › t4-revisit-5s swr-workaround default run 5 (2.6m)
+  ✓  26 tests/t4-revisit.spec.ts:9:5 › t4-revisit-5s rtk default run 1 (8.8s)
+  ✓  27 tests/t4-revisit.spec.ts:9:5 › t4-revisit-5s rtk default run 2 (8.8s)
+  ✓  28 tests/t4-revisit.spec.ts:9:5 › t4-revisit-5s rtk default run 3 (8.8s)
+  ✓  29 tests/t4-revisit.spec.ts:9:5 › t4-revisit-5s rtk default run 4 (8.8s)
+  ✓  30 tests/t4-revisit.spec.ts:9:5 › t4-revisit-5s rtk default run 5 (8.8s)
+  ✓  31 tests/t4-revisit.spec.ts:9:5 › t4-revisit-5s rtk cached run 1 (8.8s)
+  ✓  32 tests/t4-revisit.spec.ts:9:5 › t4-revisit-5s rtk cached run 2 (8.8s)
+  ✓  33 tests/t4-revisit.spec.ts:9:5 › t4-revisit-5s rtk cached run 3 (8.8s)
+  ✓  34 tests/t4-revisit.spec.ts:9:5 › t4-revisit-5s rtk cached run 4 (8.8s)
+  ✓  35 tests/t4-revisit.spec.ts:9:5 › t4-revisit-5s rtk cached run 5 (8.8s)
+
+
+  1) tests/t4-revisit.spec.ts:9:5 › t4-revisit-5s rq cached run 3 ──────────────────────────────────
+
+    Test timeout of 125000ms exceeded.
+
+    Error: page.evaluate: Test timeout of 125000ms exceeded.
+
+       at helpers.ts:47
+
+      45 |
+      46 | export async function marks(page: Page) {
+    > 47 |   return page.evaluate(() => ({
+         |               ^
+      48 |     openedAt: window.__openedAt ?? null,
+      49 |     firstChunkAt: window.__firstChunkAt ?? null,
+      50 |     doneAt: window.__doneAt ?? null,
+        at marks (/Users/marvelken-anele/Documents/streaming-ai-res/stream-once/tests/helpers.ts:47:15)
+        at /Users/marvelken-anele/Documents/streaming-ai-res/stream-once/tests/t4-revisit.spec.ts:17:32
+
+    Error Context: test-results/t4-revisit-t4-revisit-5s-rq-cached-run-3/error-context.md
+
+  2) tests/t4-revisit.spec.ts:9:5 › t4-revisit-5s swr-workaround default run 5 ─────────────────────
+
+    Test timeout of 125000ms exceeded.
+
+    Error: page.waitForTimeout: Test timeout of 125000ms exceeded.
+
+       at helpers.ts:73
+
+      71 |     });
+      72 |     if (!running && sinceChange > quietMs) return { reason: 'quiet', waitedMs: Date.now() - start };
+    > 73 |     await page.waitForTimeout(50);
+         |                ^
+      74 |   }
+      75 |   return { reason: 'timeout', waitedMs: Date.now() - start };
+      76 | }
+        at waitSettled (/Users/marvelken-anele/Documents/streaming-ai-res/stream-once/tests/helpers.ts:73:16)
+        at /Users/marvelken-anele/Documents/streaming-ai-res/stream-once/tests/t4-revisit.spec.ts:15:28
+
+    Error Context: test-results/t4-revisit-t4-revisit-5s-swr-workaround-default-run-5/error-context.md
+
+  2 failed
+    tests/t4-revisit.spec.ts:9:5 › t4-revisit-5s rq cached run 3 ───────────────────────────────────
+    tests/t4-revisit.spec.ts:9:5 › t4-revisit-5s swr-workaround default run 5 ──────────────────────
+  33 passed (13.8m)
+
+Running 35 tests using 1 worker
+
+  ✓   1 tests/t5-errors.spec.ts:8:5 › t5 errors rq default run 1 (25.2s)
+  ✓   2 tests/t5-errors.spec.ts:8:5 › t5 errors rq default run 2 (25.2s)
+  ✓   3 tests/t5-errors.spec.ts:8:5 › t5 errors rq default run 3 (25.2s)
+  ✓   4 tests/t5-errors.spec.ts:8:5 › t5 errors rq default run 4 (25.1s)
+  ✓   5 tests/t5-errors.spec.ts:8:5 › t5 errors rq default run 5 (25.2s)
+  ✓   6 tests/t5-errors.spec.ts:8:5 › t5 errors rq cached run 1 (25.2s)
+  ✓   7 tests/t5-errors.spec.ts:8:5 › t5 errors rq cached run 2 (25.2s)
+  ✓   8 tests/t5-errors.spec.ts:8:5 › t5 errors rq cached run 3 (25.2s)
+  ✓   9 tests/t5-errors.spec.ts:8:5 › t5 errors rq cached run 4 (25.2s)
+  ✓  10 tests/t5-errors.spec.ts:8:5 › t5 errors rq cached run 5 (25.3s)
+  ✓  11 tests/t5-errors.spec.ts:8:5 › t5 errors swr default run 1 (25.2s)
+  ✓  12 tests/t5-errors.spec.ts:8:5 › t5 errors swr default run 2 (25.2s)
+  ✓  13 tests/t5-errors.spec.ts:8:5 › t5 errors swr default run 3 (25.2s)
+  ✓  14 tests/t5-errors.spec.ts:8:5 › t5 errors swr default run 4 (25.2s)
+  ✓  15 tests/t5-errors.spec.ts:8:5 › t5 errors swr default run 5 (25.2s)
+  ✓  16 tests/t5-errors.spec.ts:8:5 › t5 errors swr cached run 1 (25.3s)
+  ✓  17 tests/t5-errors.spec.ts:8:5 › t5 errors swr cached run 2 (25.2s)
+  ✓  18 tests/t5-errors.spec.ts:8:5 › t5 errors swr cached run 3 (25.2s)
+  ✓  19 tests/t5-errors.spec.ts:8:5 › t5 errors swr cached run 4 (25.2s)
+  ✓  20 tests/t5-errors.spec.ts:8:5 › t5 errors swr cached run 5 (25.2s)
+  ✓  21 tests/t5-errors.spec.ts:8:5 › t5 errors swr-workaround default run 1 (25.2s)
+  ✓  22 tests/t5-errors.spec.ts:8:5 › t5 errors swr-workaround default run 2 (25.2s)
+  ✓  23 tests/t5-errors.spec.ts:8:5 › t5 errors swr-workaround default run 3 (25.2s)
+  ✓  24 tests/t5-errors.spec.ts:8:5 › t5 errors swr-workaround default run 4 (25.2s)
+  ✓  25 tests/t5-errors.spec.ts:8:5 › t5 errors swr-workaround default run 5 (25.2s)
+  ✓  26 tests/t5-errors.spec.ts:8:5 › t5 errors rtk default run 1 (25.2s)
+  ✓  27 tests/t5-errors.spec.ts:8:5 › t5 errors rtk default run 2 (25.2s)
+  ✓  28 tests/t5-errors.spec.ts:8:5 › t5 errors rtk default run 3 (25.2s)
+  ✓  29 tests/t5-errors.spec.ts:8:5 › t5 errors rtk default run 4 (25.2s)
+  ✓  30 tests/t5-errors.spec.ts:8:5 › t5 errors rtk default run 5 (25.2s)
+  ✓  31 tests/t5-errors.spec.ts:8:5 › t5 errors rtk cached run 1 (25.2s)
+  ✓  32 tests/t5-errors.spec.ts:8:5 › t5 errors rtk cached run 2 (25.2s)
+  ✓  33 tests/t5-errors.spec.ts:8:5 › t5 errors rtk cached run 3 (25.2s)
+  ✓  34 tests/t5-errors.spec.ts:8:5 › t5 errors rtk cached run 4 (25.2s)
+  ✓  35 tests/t5-errors.spec.ts:8:5 › t5 errors rtk cached run 5 (25.2s)
+
+  Slow test file: tests/t5-errors.spec.ts (14.7m)
+  Consider running tests from slow files in parallel. See: https://playwright.dev/docs/test-parallel
+  35 passed (14.7m)
+
+Running 20 tests using 1 worker
+
+  ✓   1 tests/t4-revisit.spec.ts:9:5 › t6-server-cache rq default run 1 (10.4s)
+  ✓   2 tests/t4-revisit.spec.ts:9:5 › t6-server-cache rq default run 2 (10.3s)
+  ✓   3 tests/t4-revisit.spec.ts:9:5 › t6-server-cache rq default run 3 (10.3s)
+  ✓   4 tests/t4-revisit.spec.ts:9:5 › t6-server-cache rq default run 4 (10.2s)
+  ✓   5 tests/t4-revisit.spec.ts:9:5 › t6-server-cache rq default run 5 (10.3s)
+  ✓   6 tests/t4-revisit.spec.ts:9:5 › t6-server-cache swr default run 1 (8.8s)
+  ✓   7 tests/t4-revisit.spec.ts:9:5 › t6-server-cache swr default run 2 (8.7s)
+  ✓   8 tests/t4-revisit.spec.ts:9:5 › t6-server-cache swr default run 3 (8.8s)
+  ✓   9 tests/t4-revisit.spec.ts:9:5 › t6-server-cache swr default run 4 (8.8s)
+  ✓  10 tests/t4-revisit.spec.ts:9:5 › t6-server-cache swr default run 5 (8.8s)
+  ✓  11 tests/t4-revisit.spec.ts:9:5 › t6-server-cache swr-workaround default run 1 (8.8s)
+  ✓  12 tests/t4-revisit.spec.ts:9:5 › t6-server-cache swr-workaround default run 2 (8.8s)
+  ✓  13 tests/t4-revisit.spec.ts:9:5 › t6-server-cache swr-workaround default run 3 (8.8s)
+  ✓  14 tests/t4-revisit.spec.ts:9:5 › t6-server-cache swr-workaround default run 4 (8.8s)
+  ✓  15 tests/t4-revisit.spec.ts:9:5 › t6-server-cache swr-workaround default run 5 (8.8s)
+  ✓  16 tests/t4-revisit.spec.ts:9:5 › t6-server-cache rtk default run 1 (8.8s)
+  ✓  17 tests/t4-revisit.spec.ts:9:5 › t6-server-cache rtk default run 2 (8.8s)
+  ✓  18 tests/t4-revisit.spec.ts:9:5 › t6-server-cache rtk default run 3 (8.7s)
+  ✓  19 tests/t4-revisit.spec.ts:9:5 › t6-server-cache rtk default run 4 (8.8s)
+  ✓  20 tests/t4-revisit.spec.ts:9:5 › t6-server-cache rtk default run 5 (8.8s)
+
+  20 passed (3.1m)
+
+Running 35 tests using 1 worker
+
+  ✓   1 tests/t4-revisit.spec.ts:9:5 › t4-revisit-70s rq default run 1 (1.3m)
+  ✓   2 tests/t4-revisit.spec.ts:9:5 › t4-revisit-70s rq default run 2 (1.3m)
+  ✓   3 tests/t4-revisit.spec.ts:9:5 › t4-revisit-70s rq default run 3 (1.3m)
+  ✓   4 tests/t4-revisit.spec.ts:9:5 › t4-revisit-70s rq default run 4 (1.3m)
+  ✓   5 tests/t4-revisit.spec.ts:9:5 › t4-revisit-70s rq default run 5 (1.3m)
+  ✓   6 tests/t4-revisit.spec.ts:9:5 › t4-revisit-70s rq cached run 1 (1.2m)
+  ✓   7 tests/t4-revisit.spec.ts:9:5 › t4-revisit-70s rq cached run 2 (1.2m)
+  ✓   8 tests/t4-revisit.spec.ts:9:5 › t4-revisit-70s rq cached run 3 (1.2m)
+  ✓   9 tests/t4-revisit.spec.ts:9:5 › t4-revisit-70s rq cached run 4 (1.2m)
+  ✓  10 tests/t4-revisit.spec.ts:9:5 › t4-revisit-70s rq cached run 5 (1.2m)
+  ✓  11 tests/t4-revisit.spec.ts:9:5 › t4-revisit-70s swr default run 1 (1.2m)
+  ✓  12 tests/t4-revisit.spec.ts:9:5 › t4-revisit-70s swr default run 2 (1.2m)
+  ✓  13 tests/t4-revisit.spec.ts:9:5 › t4-revisit-70s swr default run 3 (1.2m)
+  ✓  14 tests/t4-revisit.spec.ts:9:5 › t4-revisit-70s swr default run 4 (1.2m)
+  ✓  15 tests/t4-revisit.spec.ts:9:5 › t4-revisit-70s swr default run 5 (1.2m)
+  ✓  16 tests/t4-revisit.spec.ts:9:5 › t4-revisit-70s swr cached run 1 (1.2m)
+  ✓  17 tests/t4-revisit.spec.ts:9:5 › t4-revisit-70s swr cached run 2 (1.2m)
+  ✓  18 tests/t4-revisit.spec.ts:9:5 › t4-revisit-70s swr cached run 3 (1.2m)
+  ✓  19 tests/t4-revisit.spec.ts:9:5 › t4-revisit-70s swr cached run 4 (1.2m)
+  ✓  20 tests/t4-revisit.spec.ts:9:5 › t4-revisit-70s swr cached run 5 (1.2m)
+  ✓  21 tests/t4-revisit.spec.ts:9:5 › t4-revisit-70s swr-workaround default run 1 (1.2m)
+  ✓  22 tests/t4-revisit.spec.ts:9:5 › t4-revisit-70s swr-workaround default run 2 (1.3m)
+  ✓  23 tests/t4-revisit.spec.ts:9:5 › t4-revisit-70s swr-workaround default run 3 (1.3m)
+  ✓  24 tests/t4-revisit.spec.ts:9:5 › t4-revisit-70s swr-workaround default run 4 (1.2m)
+  ✓  25 tests/t4-revisit.spec.ts:9:5 › t4-revisit-70s swr-workaround default run 5 (1.2m)
+  ✓  26 tests/t4-revisit.spec.ts:9:5 › t4-revisit-70s rtk default run 1 (1.3m)
+  ✓  27 tests/t4-revisit.spec.ts:9:5 › t4-revisit-70s rtk default run 2 (1.3m)
+  ✓  28 tests/t4-revisit.spec.ts:9:5 › t4-revisit-70s rtk default run 3 (1.3m)
+  ✓  29 tests/t4-revisit.spec.ts:9:5 › t4-revisit-70s rtk default run 4 (1.3m)
+  ✓  30 tests/t4-revisit.spec.ts:9:5 › t4-revisit-70s rtk default run 5 (1.3m)
+  ✓  31 tests/t4-revisit.spec.ts:9:5 › t4-revisit-70s rtk cached run 1 (1.2m)
+  ✓  32 tests/t4-revisit.spec.ts:9:5 › t4-revisit-70s rtk cached run 2 (1.2m)
+  ✓  33 tests/t4-revisit.spec.ts:9:5 › t4-revisit-70s rtk cached run 3 (1.2m)
+  ✓  34 tests/t4-revisit.spec.ts:9:5 › t4-revisit-70s rtk cached run 4 (1.2m)
+  ✓  35 tests/t4-revisit.spec.ts:9:5 › t4-revisit-70s rtk cached run 5 (1.2m)
+
+  Slow test file: tests/t4-revisit.spec.ts (43.7m)
+  Consider running tests from slow files in parallel. See: https://playwright.dev/docs/test-parallel
+  35 passed (43.7m)
+ALL_DONE

@@ -1,0 +1,505 @@
+{
+  "suite": "real-t3-double",
+  "name": "swr-default-run1",
+  "savedAt": "2026-12-19T13:37:55.490Z",
+  "lib": "swr",
+  "config": "default",
+  "run": 1,
+  "settled": {
+    "reason": "quiet",
+    "waitedMs": 3569
+  },
+  "mode": "real",
+  "panels": 2,
+  "bothPanelsSameText": true,
+  "panelStates": [
+    "non-empty",
+    "non-empty"
+  ],
+  "panelLengths": [
+    733,
+    733
+  ],
+  "profilerCommits": 80,
+  "httpRequests": 1,
+  "modelCalls": 1,
+  "serverCalls": [
+    {
+      "n": 1,
+      "ticketId": "T-1001",
+      "startedAt": 14091,
+      "outcome": "completed",
+      "chunks": 134,
+      "chunksAfterAbort": 0,
+      "firstChunkMs": 731,
+      "endedAt": 16672
+    }
+  ],
+  "usage": [
+    {
+      "ticketId": "T-1001",
+      "at": 16673,
+      "totalUsage": {
+        "inputTokens": 245,
+        "inputTokenDetails": {
+          "noCacheTokens": 245,
+          "cacheReadTokens": 0,
+          "cacheWriteTokens": 0
+        },
+        "outputTokens": 134,
+        "outputTokenDetails": {
+          "textTokens": 134,
+          "reasoningTokens": 0
+        },
+        "totalTokens": 379,
+        "raw": {
+          "prompt_tokens": 245,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "completion_tokens": 134,
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          },
+          "total_tokens": 379,
+          "cost": 0.00011715,
+          "cost_details": {
+            "upstream_inference_cost": 0.00011715,
+            "upstream_inference_prompt_cost": 0.00003675,
+            "upstream_inference_completions_cost": 0.0000804
+          },
+          "is_byok": false
+        }
+      },
+      "providerMetadata": {
+        "openrouter": {
+          "usage": {
+            "promptTokens": 245,
+            "promptTokensDetails": {
+              "cachedTokens": 0
+            },
+            "completionTokens": 134,
+            "completionTokensDetails": {
+              "reasoningTokens": 0
+            },
+            "cost": 0.00011715,
+            "totalTokens": 379,
+            "costDetails": {
+              "upstreamInferenceCost": 0.00011715
+            }
+          },
+          "provider": "OpenAI",
+          "reasoning_details": []
+        }
+      }
+    }
+  ],
+  "textLog": [
+    {
+      "panel": 0,
+      "t": 64.30000001192093,
+      "len": 0
+    },
+    {
+      "panel": 1,
+      "t": 65.19999998807907,
+      "len": 0
+    },
+    {
+      "panel": 0,
+      "t": 802.8000000119209,
+      "len": 18
+    },
+    {
+      "panel": 1,
+      "t": 802.8000000119209,
+      "len": 18
+    },
+    {
+      "panel": 0,
+      "t": 843.1000000238419,
+      "len": 29
+    },
+    {
+      "panel": 1,
+      "t": 843.1000000238419,
+      "len": 29
+    },
+    {
+      "panel": 0,
+      "t": 846,
+      "len": 33
+    },
+    {
+      "panel": 1,
+      "t": 846,
+      "len": 33
+    },
+    {
+      "panel": 0,
+      "t": 875.8000000119209,
+      "len": 42
+    },
+    {
+      "panel": 1,
+      "t": 875.8000000119209,
+      "len": 42
+    },
+    {
+      "panel": 0,
+      "t": 876.6999999880791,
+      "len": 48
+    },
+    {
+      "panel": 1,
+      "t": 876.6999999880791,
+      "len": 48
+    },
+    {
+      "panel": 0,
+      "t": 885.9000000357628,
+      "len": 62
+    },
+    {
+      "panel": 1,
+      "t": 885.9000000357628,
+      "len": 62
+    },
+    {
+      "panel": 0,
+      "t": 963.3000000119209,
+      "len": 82
+    },
+    {
+      "panel": 1,
+      "t": 963.4000000357628,
+      "len": 82
+    },
+    {
+      "panel": 0,
+      "t": 995.1000000238419,
+      "len": 101
+    },
+    {
+      "panel": 1,
+      "t": 995.1000000238419,
+      "len": 101
+    },
+    {
+      "panel": 0,
+      "t": 1170.699999988079,
+      "len": 128
+    },
+    {
+      "panel": 1,
+      "t": 1170.699999988079,
+      "len": 128
+    },
+    {
+      "panel": 0,
+      "t": 1199.1000000238419,
+      "len": 154
+    },
+    {
+      "panel": 1,
+      "t": 1199.199999988079,
+      "len": 154
+    },
+    {
+      "panel": 0,
+      "t": 1221.4000000357628,
+      "len": 158
+    },
+    {
+      "panel": 1,
+      "t": 1221.4000000357628,
+      "len": 158
+    },
+    {
+      "panel": 0,
+      "t": 1222.300000011921,
+      "len": 168
+    },
+    {
+      "panel": 1,
+      "t": 1222.300000011921,
+      "len": 168
+    },
+    {
+      "panel": 0,
+      "t": 1225.6000000238419,
+      "len": 180
+    },
+    {
+      "panel": 1,
+      "t": 1225.6000000238419,
+      "len": 180
+    },
+    {
+      "panel": 0,
+      "t": 1225.9000000357628,
+      "len": 190
+    },
+    {
+      "panel": 1,
+      "t": 1225.9000000357628,
+      "len": 190
+    },
+    {
+      "panel": 0,
+      "t": 1413.699999988079,
+      "len": 236
+    },
+    {
+      "panel": 1,
+      "t": 1413.699999988079,
+      "len": 236
+    },
+    {
+      "panel": 0,
+      "t": 1415.6000000238419,
+      "len": 258
+    },
+    {
+      "panel": 1,
+      "t": 1415.6000000238419,
+      "len": 258
+    },
+    {
+      "panel": 0,
+      "t": 1433.699999988079,
+      "len": 285
+    },
+    {
+      "panel": 1,
+      "t": 1433.699999988079,
+      "len": 285
+    },
+    {
+      "panel": 0,
+      "t": 1491.4000000357628,
+      "len": 310
+    },
+    {
+      "panel": 1,
+      "t": 1491.4000000357628,
+      "len": 310
+    },
+    {
+      "panel": 0,
+      "t": 1513.5,
+      "len": 335
+    },
+    {
+      "panel": 1,
+      "t": 1513.5,
+      "len": 335
+    },
+    {
+      "panel": 0,
+      "t": 1575.699999988079,
+      "len": 353
+    },
+    {
+      "panel": 1,
+      "t": 1575.699999988079,
+      "len": 353
+    },
+    {
+      "panel": 0,
+      "t": 1602.800000011921,
+      "len": 371
+    },
+    {
+      "panel": 1,
+      "t": 1602.800000011921,
+      "len": 371
+    },
+    {
+      "panel": 0,
+      "t": 1642.699999988079,
+      "len": 387
+    },
+    {
+      "panel": 1,
+      "t": 1642.699999988079,
+      "len": 387
+    },
+    {
+      "panel": 0,
+      "t": 1679.9000000357628,
+      "len": 414
+    },
+    {
+      "panel": 1,
+      "t": 1679.9000000357628,
+      "len": 414
+    },
+    {
+      "panel": 0,
+      "t": 1706.699999988079,
+      "len": 437
+    },
+    {
+      "panel": 1,
+      "t": 1706.699999988079,
+      "len": 437
+    },
+    {
+      "panel": 0,
+      "t": 1740.9000000357628,
+      "len": 464
+    },
+    {
+      "panel": 1,
+      "t": 1741,
+      "len": 464
+    },
+    {
+      "panel": 0,
+      "t": 1774,
+      "len": 481
+    },
+    {
+      "panel": 1,
+      "t": 1774,
+      "len": 481
+    },
+    {
+      "panel": 0,
+      "t": 1815.300000011921,
+      "len": 500
+    },
+    {
+      "panel": 1,
+      "t": 1815.300000011921,
+      "len": 500
+    },
+    {
+      "panel": 0,
+      "t": 1842.800000011921,
+      "len": 530
+    },
+    {
+      "panel": 1,
+      "t": 1842.800000011921,
+      "len": 530
+    },
+    {
+      "panel": 0,
+      "t": 1869.9000000357628,
+      "len": 552
+    },
+    {
+      "panel": 1,
+      "t": 1869.9000000357628,
+      "len": 552
+    },
+    {
+      "panel": 0,
+      "t": 1895.699999988079,
+      "len": 573
+    },
+    {
+      "panel": 1,
+      "t": 1895.699999988079,
+      "len": 573
+    },
+    {
+      "panel": 0,
+      "t": 1940.199999988079,
+      "len": 594
+    },
+    {
+      "panel": 1,
+      "t": 1940.199999988079,
+      "len": 594
+    },
+    {
+      "panel": 0,
+      "t": 2009.1000000238419,
+      "len": 612
+    },
+    {
+      "panel": 1,
+      "t": 2009.1000000238419,
+      "len": 612
+    },
+    {
+      "panel": 0,
+      "t": 2063.600000023842,
+      "len": 622
+    },
+    {
+      "panel": 1,
+      "t": 2063.600000023842,
+      "len": 622
+    },
+    {
+      "panel": 0,
+      "t": 2067.900000035763,
+      "len": 634
+    },
+    {
+      "panel": 1,
+      "t": 2067.900000035763,
+      "len": 634
+    },
+    {
+      "panel": 0,
+      "t": 2132.800000011921,
+      "len": 654
+    },
+    {
+      "panel": 1,
+      "t": 2132.800000011921,
+      "len": 654
+    },
+    {
+      "panel": 0,
+      "t": 2206.100000023842,
+      "len": 681
+    },
+    {
+      "panel": 1,
+      "t": 2206.100000023842,
+      "len": 681
+    },
+    {
+      "panel": 0,
+      "t": 2316.600000023842,
+      "len": 702
+    },
+    {
+      "panel": 1,
+      "t": 2316.600000023842,
+      "len": 702
+    },
+    {
+      "panel": 0,
+      "t": 2338.400000035763,
+      "len": 727
+    },
+    {
+      "panel": 1,
+      "t": 2338.400000035763,
+      "len": 727
+    },
+    {
+      "panel": 0,
+      "t": 2589.5,
+      "len": 733
+    },
+    {
+      "panel": 1,
+      "t": 2589.5,
+      "len": 733
+    }
+  ],
+  "openedAt": 62.80000001192093
+}

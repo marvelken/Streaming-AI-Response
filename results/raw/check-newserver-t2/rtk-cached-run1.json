@@ -1,0 +1,51 @@
+{
+  "suite": "check-newserver-t2",
+  "name": "rtk-cached-run1",
+  "savedAt": "2026-12-19T14:42:40.545Z",
+  "lib": "rtk",
+  "config": "cached",
+  "run": 1,
+  "textLengthAtBack": 114,
+  "serverSawAbort": false,
+  "modelCallsAborted": 0,
+  "chunksSentBeforeAbort": 0,
+  "firstCallOutcomeAfter3s": "completed",
+  "firstCallChunks": 120,
+  "streamKeptRunningInBackground": true,
+  "modelCallsBeforeReopen": 1,
+  "reopen": {
+    "stateRightAfterClick": "full",
+    "firstCommitLength": 770,
+    "stateAtFirstCommit": "full",
+    "settled": {
+      "reason": "full-text",
+      "waitedMs": 4
+    },
+    "finalState": "full",
+    "finalLength": 770,
+    "expectedLength": 770,
+    "timeToFullTextMs": 0.8999999761581421,
+    "textLengthSequence": [
+      770
+    ],
+    "wentBackToEmpty": false
+  },
+  "extraModelCallsAfterReopen": 0,
+  "extraHttpRequestsAfterReopen": 0,
+  "totals": {
+    "httpRequests": 1,
+    "modelCalls": 1
+  },
+  "serverCalls": [
+    {
+      "n": 1,
+      "ticketId": "T-1001",
+      "startedAt": 41295,
+      "outcome": "completed",
+      "chunks": 120,
+      "chunksAfterAbort": 0,
+      "firstChunkMs": 56,
+      "endedAt": 44616
+    }
+  ]
+}

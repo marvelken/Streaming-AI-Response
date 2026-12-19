@@ -1,0 +1,385 @@
+{
+  "suite": "real-t3-double",
+  "name": "rtk-default-run1",
+  "savedAt": "2026-12-19T13:38:06.689Z",
+  "lib": "rtk",
+  "config": "default",
+  "run": 1,
+  "settled": {
+    "reason": "quiet",
+    "waitedMs": 3186
+  },
+  "mode": "real",
+  "panels": 2,
+  "bothPanelsSameText": true,
+  "panelStates": [
+    "non-empty",
+    "non-empty"
+  ],
+  "panelLengths": [
+    570,
+    570
+  ],
+  "profilerCommits": 60,
+  "httpRequests": 1,
+  "modelCalls": 1,
+  "serverCalls": [
+    {
+      "n": 1,
+      "ticketId": "T-1001",
+      "startedAt": 25675,
+      "outcome": "completed",
+      "chunks": 105,
+      "chunksAfterAbort": 0,
+      "firstChunkMs": 890,
+      "endedAt": 27867
+    }
+  ],
+  "usage": [
+    {
+      "ticketId": "T-1001",
+      "at": 27867,
+      "totalUsage": {
+        "inputTokens": 245,
+        "inputTokenDetails": {
+          "noCacheTokens": 245,
+          "cacheReadTokens": 0,
+          "cacheWriteTokens": 0
+        },
+        "outputTokens": 105,
+        "outputTokenDetails": {
+          "textTokens": 105,
+          "reasoningTokens": 0
+        },
+        "totalTokens": 350,
+        "raw": {
+          "prompt_tokens": 245,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "completion_tokens": 105,
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          },
+          "total_tokens": 350,
+          "cost": 0.00009975,
+          "cost_details": {
+            "upstream_inference_cost": 0.00009975,
+            "upstream_inference_prompt_cost": 0.00003675,
+            "upstream_inference_completions_cost": 0.000063
+          },
+          "is_byok": false
+        }
+      },
+      "providerMetadata": {
+        "openrouter": {
+          "usage": {
+            "promptTokens": 245,
+            "promptTokensDetails": {
+              "cachedTokens": 0
+            },
+            "completionTokens": 105,
+            "completionTokensDetails": {
+              "reasoningTokens": 0
+            },
+            "cost": 0.00009975,
+            "totalTokens": 350,
+            "costDetails": {
+              "upstreamInferenceCost": 0.00009975
+            }
+          },
+          "provider": "OpenAI",
+          "reasoning_details": []
+        }
+      }
+    }
+  ],
+  "textLog": [
+    {
+      "panel": 0,
+      "t": 61.89999997615814,
+      "len": 0
+    },
+    {
+      "panel": 1,
+      "t": 61.89999997615814,
+      "len": 0
+    },
+    {
+      "panel": 0,
+      "t": 962,
+      "len": 18
+    },
+    {
+      "panel": 1,
+      "t": 962,
+      "len": 18
+    },
+    {
+      "panel": 0,
+      "t": 1008,
+      "len": 38
+    },
+    {
+      "panel": 1,
+      "t": 1008,
+      "len": 38
+    },
+    {
+      "panel": 0,
+      "t": 1025.3999999761581,
+      "len": 63
+    },
+    {
+      "panel": 1,
+      "t": 1025.3999999761581,
+      "len": 63
+    },
+    {
+      "panel": 0,
+      "t": 1075.5999999642372,
+      "len": 84
+    },
+    {
+      "panel": 1,
+      "t": 1075.5999999642372,
+      "len": 84
+    },
+    {
+      "panel": 0,
+      "t": 1103.300000011921,
+      "len": 104
+    },
+    {
+      "panel": 1,
+      "t": 1103.300000011921,
+      "len": 104
+    },
+    {
+      "panel": 0,
+      "t": 1108.5,
+      "len": 105
+    },
+    {
+      "panel": 1,
+      "t": 1108.5,
+      "len": 105
+    },
+    {
+      "panel": 0,
+      "t": 1124.800000011921,
+      "len": 131
+    },
+    {
+      "panel": 1,
+      "t": 1124.800000011921,
+      "len": 131
+    },
+    {
+      "panel": 0,
+      "t": 1322.800000011921,
+      "len": 152
+    },
+    {
+      "panel": 1,
+      "t": 1322.800000011921,
+      "len": 152
+    },
+    {
+      "panel": 0,
+      "t": 1427,
+      "len": 162
+    },
+    {
+      "panel": 1,
+      "t": 1427,
+      "len": 162
+    },
+    {
+      "panel": 0,
+      "t": 1440.0999999642372,
+      "len": 202
+    },
+    {
+      "panel": 1,
+      "t": 1440.0999999642372,
+      "len": 202
+    },
+    {
+      "panel": 0,
+      "t": 1472.699999988079,
+      "len": 219
+    },
+    {
+      "panel": 1,
+      "t": 1472.699999988079,
+      "len": 219
+    },
+    {
+      "panel": 0,
+      "t": 1655.0999999642372,
+      "len": 227
+    },
+    {
+      "panel": 1,
+      "t": 1655.199999988079,
+      "len": 227
+    },
+    {
+      "panel": 0,
+      "t": 1656.800000011921,
+      "len": 261
+    },
+    {
+      "panel": 1,
+      "t": 1656.800000011921,
+      "len": 261
+    },
+    {
+      "panel": 0,
+      "t": 1674.300000011921,
+      "len": 302
+    },
+    {
+      "panel": 1,
+      "t": 1674.300000011921,
+      "len": 302
+    },
+    {
+      "panel": 0,
+      "t": 1692,
+      "len": 338
+    },
+    {
+      "panel": 1,
+      "t": 1692,
+      "len": 338
+    },
+    {
+      "panel": 0,
+      "t": 1708.3999999761581,
+      "len": 402
+    },
+    {
+      "panel": 1,
+      "t": 1708.3999999761581,
+      "len": 402
+    },
+    {
+      "panel": 0,
+      "t": 1742.0999999642372,
+      "len": 410
+    },
+    {
+      "panel": 1,
+      "t": 1742.199999988079,
+      "len": 410
+    },
+    {
+      "panel": 0,
+      "t": 1758.5,
+      "len": 423
+    },
+    {
+      "panel": 1,
+      "t": 1758.5,
+      "len": 423
+    },
+    {
+      "panel": 0,
+      "t": 1775.0999999642372,
+      "len": 441
+    },
+    {
+      "panel": 1,
+      "t": 1775.0999999642372,
+      "len": 441
+    },
+    {
+      "panel": 0,
+      "t": 1791.800000011921,
+      "len": 456
+    },
+    {
+      "panel": 1,
+      "t": 1791.800000011921,
+      "len": 456
+    },
+    {
+      "panel": 0,
+      "t": 1808.3999999761581,
+      "len": 460
+    },
+    {
+      "panel": 1,
+      "t": 1808.3999999761581,
+      "len": 460
+    },
+    {
+      "panel": 0,
+      "t": 1858.300000011921,
+      "len": 485
+    },
+    {
+      "panel": 1,
+      "t": 1858.300000011921,
+      "len": 485
+    },
+    {
+      "panel": 0,
+      "t": 1882.0999999642372,
+      "len": 516
+    },
+    {
+      "panel": 1,
+      "t": 1882.0999999642372,
+      "len": 516
+    },
+    {
+      "panel": 0,
+      "t": 1949.5999999642372,
+      "len": 533
+    },
+    {
+      "panel": 1,
+      "t": 1949.5999999642372,
+      "len": 533
+    },
+    {
+      "panel": 0,
+      "t": 2011.199999988079,
+      "len": 559
+    },
+    {
+      "panel": 1,
+      "t": 2011.199999988079,
+      "len": 559
+    },
+    {
+      "panel": 0,
+      "t": 2214.899999976158,
+      "len": 562
+    },
+    {
+      "panel": 1,
+      "t": 2214.899999976158,
+      "len": 562
+    },
+    {
+      "panel": 0,
+      "t": 2225.099999964237,
+      "len": 570
+    },
+    {
+      "panel": 1,
+      "t": 2225.099999964237,
+      "len": 570
+    }
+  ],
+  "openedAt": 60.30000001192093
+}

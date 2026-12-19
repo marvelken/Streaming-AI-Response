@@ -1,0 +1,101 @@
+{
+  "suite": "t5-errors",
+  "name": "rtk-default-run3",
+  "savedAt": "2026-12-19T12:46:33.277Z",
+  "lib": "rtk",
+  "config": "default",
+  "run": 3,
+  "observeMs": 25000,
+  "errorAfter": 40,
+  "finalShows": "partial text only",
+  "finalLength": 252,
+  "finalError": null,
+  "everShowedError": false,
+  "everShowedPartial": true,
+  "modelCalls": 1,
+  "retriesByClient": 0,
+  "httpRequests": 1,
+  "modelCallsErrored": 1,
+  "callStartTimesMs": [
+    0
+  ],
+  "stateChanges": [
+    {
+      "t": 8,
+      "state": "empty",
+      "len": 0,
+      "error": null
+    },
+    {
+      "t": 110,
+      "state": "partial",
+      "len": 22,
+      "error": null
+    },
+    {
+      "t": 218,
+      "state": "partial",
+      "len": 45,
+      "error": null
+    },
+    {
+      "t": 327,
+      "state": "partial",
+      "len": 68,
+      "error": null
+    },
+    {
+      "t": 437,
+      "state": "partial",
+      "len": 87,
+      "error": null
+    },
+    {
+      "t": 544,
+      "state": "partial",
+      "len": 107,
+      "error": null
+    },
+    {
+      "t": 651,
+      "state": "partial",
+      "len": 129,
+      "error": null
+    },
+    {
+      "t": 759,
+      "state": "partial",
+      "len": 159,
+      "error": null
+    },
+    {
+      "t": 866,
+      "state": "partial",
+      "len": 184,
+      "error": null
+    },
+    {
+      "t": 976,
+      "state": "partial",
+      "len": 210,
+      "error": null
+    },
+    {
+      "t": 1083,
+      "state": "partial",
+      "len": 244,
+      "error": null
+    },
+    {
+      "t": 1190,
+      "state": "partial",
+      "len": 252,
+      "error": null
+    }
+  ],
+  "appErrors": [],
+  "consoleErrors": [
+    "Failed to load resource: net::ERR_INCOMPLETE_CHUNKED_ENCODING",
+    "summary stream failed TypeError: network error"
+  ]
+}

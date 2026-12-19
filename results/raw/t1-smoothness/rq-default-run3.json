@@ -1,0 +1,33 @@
+{
+  "suite": "t1-smoothness",
+  "name": "rq-default-run3",
+  "savedAt": "2026-12-19T12:11:00.003Z",
+  "lib": "rq",
+  "config": "default",
+  "run": 3,
+  "settled": {
+    "reason": "full-text",
+    "waitedMs": 3280
+  },
+  "timeToFirstChunkMs": 60.5,
+  "timeToFullTextMs": 3245.699999988079,
+  "profilerCommits": 122,
+  "textChanges": 121,
+  "finalState": "full",
+  "finalLength": 770,
+  "expectedLength": 770,
+  "httpRequests": 1,
+  "modelCalls": 1,
+  "serverCalls": [
+    {
+      "n": 1,
+      "ticketId": "T-1001",
+      "startedAt": 8782,
+      "outcome": "completed",
+      "chunks": 120,
+      "chunksAfterAbort": 0,
+      "firstChunkMs": 54,
+      "endedAt": 12076
+    }
+  ]
+}

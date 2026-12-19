@@ -1,0 +1,5782 @@
+{
+  "suite": "t4-revisit-70s",
+  "spec": "tests/t4-revisit.spec.ts",
+  "env": {
+    "REVISIT_WAIT_MS": "70000"
+  },
+  "server": {
+    "ok": true,
+    "mode": "mock",
+    "errorAfter": null,
+    "serverCache": false
+  },
+  "playwrightExitCode": 0,
+  "wallClockMs": 2662076,
+  "runs": [
+    {
+      "suite": "t4-revisit-70s",
+      "name": "rq-cached-run1",
+      "savedAt": "2026-12-19T14:01:15.365Z",
+      "lib": "rq",
+      "config": "cached",
+      "run": 1,
+      "waitMs": 70000,
+      "mode": "mock",
+      "serverCache": false,
+      "firstVisit": {
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3332
+        },
+        "state": "full",
+        "length": 770,
+        "timeToFullTextMs": 3243,
+        "httpRequests": 1,
+        "modelCalls": 1
+      },
+      "modelCallsDuringWait": 0,
+      "revisit": {
+        "firstCommitLength": 770,
+        "stateAtFirstCommit": "full",
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 4
+        },
+        "finalState": "full",
+        "finalLength": 770,
+        "referenceLength": 770,
+        "finalEqualsFirstVisit": true,
+        "timeToFullTextMs": 1.100000023841858,
+        "timeToFirstChunkMs": 1.100000023841858,
+        "textLengthSequence": [
+          770
+        ],
+        "wentBackToEmpty": false
+      },
+      "extraModelCalls": 0,
+      "extraHttpRequests": 0,
+      "totals": {
+        "httpRequests": 1,
+        "modelCalls": 1,
+        "cacheHits": 0
+      },
+      "serverCalls": [
+        {
+          "n": 1,
+          "ticketId": "T-1001",
+          "startedAt": 386890,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 54,
+          "endedAt": 390182
+        }
+      ],
+      "usage": [
+        {
+          "ticketId": "T-1001",
+          "at": 390183,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        }
+      ]
+    },
+    {
+      "suite": "t4-revisit-70s",
+      "name": "rq-cached-run2",
+      "savedAt": "2026-12-19T14:02:29.210Z",
+      "lib": "rq",
+      "config": "cached",
+      "run": 2,
+      "waitMs": 70000,
+      "mode": "mock",
+      "serverCache": false,
+      "firstVisit": {
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3326
+        },
+        "state": "full",
+        "length": 770,
+        "timeToFullTextMs": 3265.800000011921,
+        "httpRequests": 1,
+        "modelCalls": 1
+      },
+      "modelCallsDuringWait": 0,
+      "revisit": {
+        "firstCommitLength": 770,
+        "stateAtFirstCommit": "full",
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 5
+        },
+        "finalState": "full",
+        "finalLength": 770,
+        "referenceLength": 770,
+        "finalEqualsFirstVisit": true,
+        "timeToFullTextMs": 1,
+        "timeToFirstChunkMs": 1,
+        "textLengthSequence": [
+          770
+        ],
+        "wentBackToEmpty": false
+      },
+      "extraModelCalls": 0,
+      "extraHttpRequests": 0,
+      "totals": {
+        "httpRequests": 1,
+        "modelCalls": 1,
+        "cacheHits": 0
+      },
+      "serverCalls": [
+        {
+          "n": 1,
+          "ticketId": "T-1001",
+          "startedAt": 460753,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 56,
+          "endedAt": 464068
+        }
+      ],
+      "usage": [
+        {
+          "ticketId": "T-1001",
+          "at": 464069,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        }
+      ]
+    },
+    {
+      "suite": "t4-revisit-70s",
+      "name": "rq-cached-run3",
+      "savedAt": "2026-12-19T14:03:43.053Z",
+      "lib": "rq",
+      "config": "cached",
+      "run": 3,
+      "waitMs": 70000,
+      "mode": "mock",
+      "serverCache": false,
+      "firstVisit": {
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3322
+        },
+        "state": "full",
+        "length": 770,
+        "timeToFullTextMs": 3259.2999999523163,
+        "httpRequests": 1,
+        "modelCalls": 1
+      },
+      "modelCallsDuringWait": 0,
+      "revisit": {
+        "firstCommitLength": 770,
+        "stateAtFirstCommit": "full",
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3
+        },
+        "finalState": "full",
+        "finalLength": 770,
+        "referenceLength": 770,
+        "finalEqualsFirstVisit": true,
+        "timeToFullTextMs": 1.100000023841858,
+        "timeToFirstChunkMs": 1.100000023841858,
+        "textLengthSequence": [
+          770
+        ],
+        "wentBackToEmpty": false
+      },
+      "extraModelCalls": 0,
+      "extraHttpRequests": 0,
+      "totals": {
+        "httpRequests": 1,
+        "modelCalls": 1,
+        "cacheHits": 0
+      },
+      "serverCalls": [
+        {
+          "n": 1,
+          "ticketId": "T-1001",
+          "startedAt": 534601,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 55,
+          "endedAt": 537908
+        }
+      ],
+      "usage": [
+        {
+          "ticketId": "T-1001",
+          "at": 537909,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        }
+      ]
+    },
+    {
+      "suite": "t4-revisit-70s",
+      "name": "rq-cached-run4",
+      "savedAt": "2026-12-19T14:04:56.897Z",
+      "lib": "rq",
+      "config": "cached",
+      "run": 4,
+      "waitMs": 70000,
+      "mode": "mock",
+      "serverCache": false,
+      "firstVisit": {
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3322
+        },
+        "state": "full",
+        "length": 770,
+        "timeToFullTextMs": 3253.100000023842,
+        "httpRequests": 1,
+        "modelCalls": 1
+      },
+      "modelCallsDuringWait": 0,
+      "revisit": {
+        "firstCommitLength": 770,
+        "stateAtFirstCommit": "full",
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3
+        },
+        "finalState": "full",
+        "finalLength": 770,
+        "referenceLength": 770,
+        "finalEqualsFirstVisit": true,
+        "timeToFullTextMs": 0.800000011920929,
+        "timeToFirstChunkMs": 0.800000011920929,
+        "textLengthSequence": [
+          770
+        ],
+        "wentBackToEmpty": false
+      },
+      "extraModelCalls": 0,
+      "extraHttpRequests": 0,
+      "totals": {
+        "httpRequests": 1,
+        "modelCalls": 1,
+        "cacheHits": 0
+      },
+      "serverCalls": [
+        {
+          "n": 1,
+          "ticketId": "T-1001",
+          "startedAt": 608430,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 55,
+          "endedAt": 611731
+        }
+      ],
+      "usage": [
+        {
+          "ticketId": "T-1001",
+          "at": 611731,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        }
+      ]
+    },
+    {
+      "suite": "t4-revisit-70s",
+      "name": "rq-cached-run5",
+      "savedAt": "2026-12-19T14:06:10.730Z",
+      "lib": "rq",
+      "config": "cached",
+      "run": 5,
+      "waitMs": 70000,
+      "mode": "mock",
+      "serverCache": false,
+      "firstVisit": {
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3306
+        },
+        "state": "full",
+        "length": 770,
+        "timeToFullTextMs": 3253.199999988079,
+        "httpRequests": 1,
+        "modelCalls": 1
+      },
+      "modelCallsDuringWait": 0,
+      "revisit": {
+        "firstCommitLength": 770,
+        "stateAtFirstCommit": "full",
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3
+        },
+        "finalState": "full",
+        "finalLength": 770,
+        "referenceLength": 770,
+        "finalEqualsFirstVisit": true,
+        "timeToFullTextMs": 1.100000023841858,
+        "timeToFirstChunkMs": 1.100000023841858,
+        "textLengthSequence": [
+          770
+        ],
+        "wentBackToEmpty": false
+      },
+      "extraModelCalls": 0,
+      "extraHttpRequests": 0,
+      "totals": {
+        "httpRequests": 1,
+        "modelCalls": 1,
+        "cacheHits": 0
+      },
+      "serverCalls": [
+        {
+          "n": 1,
+          "ticketId": "T-1001",
+          "startedAt": 682277,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 55,
+          "endedAt": 685579
+        }
+      ],
+      "usage": [
+        {
+          "ticketId": "T-1001",
+          "at": 685579,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        }
+      ]
+    },
+    {
+      "suite": "t4-revisit-70s",
+      "name": "rq-default-run1",
+      "savedAt": "2026-12-19T13:54:52.794Z",
+      "lib": "rq",
+      "config": "default",
+      "run": 1,
+      "waitMs": 70000,
+      "mode": "mock",
+      "serverCache": false,
+      "firstVisit": {
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3353
+        },
+        "state": "full",
+        "length": 770,
+        "timeToFullTextMs": 3285,
+        "httpRequests": 1,
+        "modelCalls": 1
+      },
+      "modelCallsDuringWait": 0,
+      "revisit": {
+        "firstCommitLength": 770,
+        "stateAtFirstCommit": "full",
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3342
+        },
+        "finalState": "full",
+        "finalLength": 770,
+        "referenceLength": 770,
+        "finalEqualsFirstVisit": true,
+        "timeToFullTextMs": 3267.7000000476837,
+        "timeToFirstChunkMs": 0.7000000476837158,
+        "textLengthSequence": [
+          770,
+          0,
+          9,
+          13,
+          22,
+          30,
+          32,
+          40,
+          45,
+          53,
+          59,
+          61,
+          68,
+          75,
+          78,
+          82,
+          87,
+          91,
+          94,
+          98,
+          107,
+          114,
+          119,
+          123,
+          129,
+          140,
+          145,
+          153,
+          159,
+          163,
+          171,
+          184,
+          191,
+          201,
+          205,
+          210,
+          219,
+          223,
+          233,
+          237,
+          244,
+          252,
+          259,
+          267,
+          276,
+          280,
+          286,
+          290,
+          292,
+          308,
+          314,
+          319,
+          325,
+          327,
+          334,
+          343,
+          353,
+          356,
+          362,
+          367,
+          371,
+          374,
+          377,
+          388,
+          391,
+          397,
+          405,
+          411,
+          416,
+          420,
+          422,
+          436,
+          445,
+          453,
+          458,
+          461,
+          472,
+          476,
+          489,
+          499,
+          508,
+          512,
+          515,
+          523,
+          527,
+          536,
+          544,
+          548,
+          556,
+          562,
+          565,
+          574,
+          578,
+          586,
+          590,
+          595,
+          601,
+          607,
+          612,
+          616,
+          623,
+          630,
+          640,
+          650,
+          656,
+          666,
+          671,
+          677,
+          689,
+          696,
+          700,
+          706,
+          713,
+          717,
+          725,
+          734,
+          738,
+          745,
+          748,
+          752,
+          759,
+          770
+        ],
+        "wentBackToEmpty": true
+      },
+      "extraModelCalls": 1,
+      "extraHttpRequests": 1,
+      "totals": {
+        "httpRequests": 2,
+        "modelCalls": 2,
+        "cacheHits": 0
+      },
+      "serverCalls": [
+        {
+          "n": 1,
+          "ticketId": "T-1001",
+          "startedAt": 964,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 53,
+          "endedAt": 4294
+        },
+        {
+          "n": 2,
+          "ticketId": "T-1001",
+          "startedAt": 74374,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 55,
+          "endedAt": 77686
+        }
+      ],
+      "usage": [
+        {
+          "ticketId": "T-1001",
+          "at": 4300,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        },
+        {
+          "ticketId": "T-1001",
+          "at": 77688,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        }
+      ]
+    },
+    {
+      "suite": "t4-revisit-70s",
+      "name": "rq-default-run2",
+      "savedAt": "2026-12-19T13:56:09.957Z",
+      "lib": "rq",
+      "config": "default",
+      "run": 2,
+      "waitMs": 70000,
+      "mode": "mock",
+      "serverCache": false,
+      "firstVisit": {
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3304
+        },
+        "state": "full",
+        "length": 770,
+        "timeToFullTextMs": 3248,
+        "httpRequests": 1,
+        "modelCalls": 1
+      },
+      "modelCallsDuringWait": 0,
+      "revisit": {
+        "firstCommitLength": 770,
+        "stateAtFirstCommit": "full",
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3339
+        },
+        "finalState": "full",
+        "finalLength": 770,
+        "referenceLength": 770,
+        "finalEqualsFirstVisit": true,
+        "timeToFullTextMs": 3255.800000011921,
+        "timeToFirstChunkMs": 1.100000023841858,
+        "textLengthSequence": [
+          770,
+          0,
+          9,
+          13,
+          22,
+          30,
+          32,
+          40,
+          45,
+          53,
+          59,
+          61,
+          68,
+          75,
+          78,
+          82,
+          87,
+          91,
+          94,
+          98,
+          107,
+          114,
+          119,
+          123,
+          129,
+          140,
+          145,
+          153,
+          159,
+          163,
+          171,
+          184,
+          191,
+          201,
+          205,
+          210,
+          219,
+          223,
+          233,
+          237,
+          244,
+          252,
+          259,
+          267,
+          276,
+          280,
+          286,
+          290,
+          292,
+          308,
+          314,
+          319,
+          325,
+          327,
+          334,
+          343,
+          353,
+          356,
+          362,
+          367,
+          371,
+          374,
+          377,
+          388,
+          391,
+          397,
+          405,
+          411,
+          416,
+          420,
+          422,
+          436,
+          445,
+          453,
+          458,
+          461,
+          472,
+          476,
+          489,
+          499,
+          508,
+          512,
+          515,
+          523,
+          527,
+          536,
+          544,
+          548,
+          556,
+          562,
+          565,
+          574,
+          578,
+          586,
+          590,
+          595,
+          601,
+          607,
+          612,
+          616,
+          623,
+          630,
+          640,
+          650,
+          656,
+          666,
+          671,
+          677,
+          689,
+          696,
+          700,
+          706,
+          713,
+          717,
+          725,
+          734,
+          738,
+          745,
+          748,
+          752,
+          759,
+          770
+        ],
+        "wentBackToEmpty": true
+      },
+      "extraModelCalls": 1,
+      "extraHttpRequests": 1,
+      "totals": {
+        "httpRequests": 2,
+        "modelCalls": 2,
+        "cacheHits": 0
+      },
+      "serverCalls": [
+        {
+          "n": 1,
+          "ticketId": "T-1001",
+          "startedAt": 78172,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 57,
+          "endedAt": 81467
+        },
+        {
+          "n": 2,
+          "ticketId": "T-1001",
+          "startedAt": 151539,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 55,
+          "endedAt": 154840
+        }
+      ],
+      "usage": [
+        {
+          "ticketId": "T-1001",
+          "at": 81468,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        },
+        {
+          "ticketId": "T-1001",
+          "at": 154841,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        }
+      ]
+    },
+    {
+      "suite": "t4-revisit-70s",
+      "name": "rq-default-run3",
+      "savedAt": "2026-12-19T13:57:27.140Z",
+      "lib": "rq",
+      "config": "default",
+      "run": 3,
+      "waitMs": 70000,
+      "mode": "mock",
+      "serverCache": false,
+      "firstVisit": {
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3330
+        },
+        "state": "full",
+        "length": 770,
+        "timeToFullTextMs": 3247.899999976158,
+        "httpRequests": 1,
+        "modelCalls": 1
+      },
+      "modelCallsDuringWait": 0,
+      "revisit": {
+        "firstCommitLength": 770,
+        "stateAtFirstCommit": "full",
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3326
+        },
+        "finalState": "full",
+        "finalLength": 770,
+        "referenceLength": 770,
+        "finalEqualsFirstVisit": true,
+        "timeToFullTextMs": 3250.5,
+        "timeToFirstChunkMs": 0.8999999761581421,
+        "textLengthSequence": [
+          770,
+          0,
+          9,
+          13,
+          22,
+          30,
+          32,
+          40,
+          45,
+          53,
+          59,
+          61,
+          68,
+          75,
+          78,
+          82,
+          87,
+          91,
+          94,
+          98,
+          107,
+          114,
+          119,
+          123,
+          129,
+          140,
+          145,
+          153,
+          159,
+          163,
+          171,
+          184,
+          191,
+          201,
+          205,
+          210,
+          219,
+          223,
+          233,
+          237,
+          244,
+          252,
+          259,
+          267,
+          276,
+          280,
+          286,
+          290,
+          292,
+          308,
+          314,
+          319,
+          325,
+          327,
+          334,
+          343,
+          353,
+          356,
+          362,
+          367,
+          371,
+          374,
+          377,
+          388,
+          391,
+          397,
+          405,
+          411,
+          416,
+          420,
+          422,
+          436,
+          445,
+          453,
+          458,
+          461,
+          472,
+          476,
+          489,
+          499,
+          508,
+          512,
+          515,
+          523,
+          527,
+          536,
+          544,
+          548,
+          556,
+          562,
+          565,
+          574,
+          578,
+          586,
+          590,
+          595,
+          601,
+          607,
+          612,
+          616,
+          623,
+          630,
+          640,
+          650,
+          656,
+          666,
+          671,
+          677,
+          689,
+          696,
+          700,
+          706,
+          713,
+          717,
+          725,
+          734,
+          738,
+          745,
+          748,
+          752,
+          759,
+          770
+        ],
+        "wentBackToEmpty": true
+      },
+      "extraModelCalls": 1,
+      "extraHttpRequests": 1,
+      "totals": {
+        "httpRequests": 2,
+        "modelCalls": 2,
+        "cacheHits": 0
+      },
+      "serverCalls": [
+        {
+          "n": 1,
+          "ticketId": "T-1001",
+          "startedAt": 155335,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 55,
+          "endedAt": 158631
+        },
+        {
+          "n": 2,
+          "ticketId": "T-1001",
+          "startedAt": 228734,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 56,
+          "endedAt": 232028
+        }
+      ],
+      "usage": [
+        {
+          "ticketId": "T-1001",
+          "at": 158633,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        },
+        {
+          "ticketId": "T-1001",
+          "at": 232029,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        }
+      ]
+    },
+    {
+      "suite": "t4-revisit-70s",
+      "name": "rq-default-run4",
+      "savedAt": "2026-12-19T13:58:44.344Z",
+      "lib": "rq",
+      "config": "default",
+      "run": 4,
+      "waitMs": 70000,
+      "mode": "mock",
+      "serverCache": false,
+      "firstVisit": {
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3354
+        },
+        "state": "full",
+        "length": 770,
+        "timeToFullTextMs": 3252.5,
+        "httpRequests": 1,
+        "modelCalls": 1
+      },
+      "modelCallsDuringWait": 0,
+      "revisit": {
+        "firstCommitLength": 770,
+        "stateAtFirstCommit": "full",
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3333
+        },
+        "finalState": "full",
+        "finalLength": 770,
+        "referenceLength": 770,
+        "finalEqualsFirstVisit": true,
+        "timeToFullTextMs": 3253.599999964237,
+        "timeToFirstChunkMs": 0.8999999761581421,
+        "textLengthSequence": [
+          770,
+          0,
+          9,
+          13,
+          22,
+          30,
+          32,
+          40,
+          45,
+          53,
+          59,
+          61,
+          68,
+          75,
+          78,
+          82,
+          87,
+          91,
+          94,
+          98,
+          107,
+          114,
+          119,
+          123,
+          129,
+          140,
+          145,
+          153,
+          159,
+          163,
+          171,
+          184,
+          191,
+          201,
+          205,
+          210,
+          219,
+          223,
+          233,
+          237,
+          244,
+          252,
+          259,
+          267,
+          276,
+          280,
+          286,
+          290,
+          292,
+          308,
+          314,
+          319,
+          325,
+          327,
+          334,
+          343,
+          353,
+          356,
+          362,
+          367,
+          371,
+          374,
+          377,
+          388,
+          391,
+          397,
+          405,
+          411,
+          416,
+          420,
+          422,
+          436,
+          445,
+          453,
+          458,
+          461,
+          472,
+          476,
+          489,
+          499,
+          508,
+          512,
+          515,
+          523,
+          527,
+          536,
+          544,
+          548,
+          556,
+          562,
+          565,
+          574,
+          578,
+          586,
+          590,
+          595,
+          601,
+          607,
+          612,
+          616,
+          623,
+          630,
+          640,
+          650,
+          656,
+          666,
+          671,
+          677,
+          689,
+          696,
+          700,
+          706,
+          713,
+          717,
+          725,
+          734,
+          738,
+          745,
+          748,
+          752,
+          759,
+          770
+        ],
+        "wentBackToEmpty": true
+      },
+      "extraModelCalls": 1,
+      "extraHttpRequests": 1,
+      "totals": {
+        "httpRequests": 2,
+        "modelCalls": 2,
+        "cacheHits": 0
+      },
+      "serverCalls": [
+        {
+          "n": 1,
+          "ticketId": "T-1001",
+          "startedAt": 232515,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 55,
+          "endedAt": 235816
+        },
+        {
+          "n": 2,
+          "ticketId": "T-1001",
+          "startedAt": 305931,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 57,
+          "endedAt": 309231
+        }
+      ],
+      "usage": [
+        {
+          "ticketId": "T-1001",
+          "at": 235816,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        },
+        {
+          "ticketId": "T-1001",
+          "at": 309232,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        }
+      ]
+    },
+    {
+      "suite": "t4-revisit-70s",
+      "name": "rq-default-run5",
+      "savedAt": "2026-12-19T14:00:01.513Z",
+      "lib": "rq",
+      "config": "default",
+      "run": 5,
+      "waitMs": 70000,
+      "mode": "mock",
+      "serverCache": false,
+      "firstVisit": {
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3355
+        },
+        "state": "full",
+        "length": 770,
+        "timeToFullTextMs": 3258.099999964237,
+        "httpRequests": 1,
+        "modelCalls": 1
+      },
+      "modelCallsDuringWait": 0,
+      "revisit": {
+        "firstCommitLength": 770,
+        "stateAtFirstCommit": "full",
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3311
+        },
+        "finalState": "full",
+        "finalLength": 770,
+        "referenceLength": 770,
+        "finalEqualsFirstVisit": true,
+        "timeToFullTextMs": 3257.600000023842,
+        "timeToFirstChunkMs": 1,
+        "textLengthSequence": [
+          770,
+          0,
+          9,
+          13,
+          22,
+          30,
+          32,
+          40,
+          45,
+          53,
+          59,
+          61,
+          68,
+          75,
+          78,
+          82,
+          87,
+          91,
+          94,
+          98,
+          107,
+          114,
+          119,
+          123,
+          129,
+          140,
+          145,
+          153,
+          159,
+          163,
+          171,
+          184,
+          191,
+          201,
+          205,
+          210,
+          219,
+          223,
+          233,
+          237,
+          244,
+          252,
+          259,
+          267,
+          276,
+          280,
+          286,
+          290,
+          292,
+          308,
+          314,
+          319,
+          325,
+          327,
+          334,
+          343,
+          353,
+          356,
+          362,
+          367,
+          371,
+          374,
+          377,
+          388,
+          391,
+          397,
+          405,
+          411,
+          416,
+          420,
+          422,
+          436,
+          445,
+          453,
+          458,
+          461,
+          472,
+          476,
+          489,
+          499,
+          508,
+          512,
+          515,
+          523,
+          527,
+          536,
+          544,
+          548,
+          556,
+          562,
+          565,
+          574,
+          578,
+          586,
+          590,
+          595,
+          601,
+          607,
+          612,
+          616,
+          623,
+          630,
+          640,
+          650,
+          656,
+          666,
+          671,
+          677,
+          689,
+          696,
+          700,
+          706,
+          713,
+          717,
+          725,
+          734,
+          738,
+          745,
+          748,
+          752,
+          759,
+          770
+        ],
+        "wentBackToEmpty": true
+      },
+      "extraModelCalls": 1,
+      "extraHttpRequests": 1,
+      "totals": {
+        "httpRequests": 2,
+        "modelCalls": 2,
+        "cacheHits": 0
+      },
+      "serverCalls": [
+        {
+          "n": 1,
+          "ticketId": "T-1001",
+          "startedAt": 309712,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 55,
+          "endedAt": 313018
+        },
+        {
+          "n": 2,
+          "ticketId": "T-1001",
+          "startedAt": 383126,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 54,
+          "endedAt": 386431
+        }
+      ],
+      "usage": [
+        {
+          "ticketId": "T-1001",
+          "at": 313019,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        },
+        {
+          "ticketId": "T-1001",
+          "at": 386431,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        }
+      ]
+    },
+    {
+      "suite": "t4-revisit-70s",
+      "name": "rtk-cached-run1",
+      "savedAt": "2026-12-19T14:33:00.983Z",
+      "lib": "rtk",
+      "config": "cached",
+      "run": 1,
+      "waitMs": 70000,
+      "mode": "mock",
+      "serverCache": false,
+      "firstVisit": {
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3333
+        },
+        "state": "full",
+        "length": 770,
+        "timeToFullTextMs": 3264.800000011921,
+        "httpRequests": 1,
+        "modelCalls": 1
+      },
+      "modelCallsDuringWait": 0,
+      "revisit": {
+        "firstCommitLength": 770,
+        "stateAtFirstCommit": "full",
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3
+        },
+        "finalState": "full",
+        "finalLength": 770,
+        "referenceLength": 770,
+        "finalEqualsFirstVisit": true,
+        "timeToFullTextMs": 0.9000000357627869,
+        "timeToFirstChunkMs": 0.9000000357627869,
+        "textLengthSequence": [
+          770
+        ],
+        "wentBackToEmpty": false
+      },
+      "extraModelCalls": 0,
+      "extraHttpRequests": 0,
+      "totals": {
+        "httpRequests": 1,
+        "modelCalls": 1,
+        "cacheHits": 0
+      },
+      "serverCalls": [
+        {
+          "n": 1,
+          "ticketId": "T-1001",
+          "startedAt": 2292513,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 55,
+          "endedAt": 2295806
+        }
+      ],
+      "usage": [
+        {
+          "ticketId": "T-1001",
+          "at": 2295807,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        }
+      ]
+    },
+    {
+      "suite": "t4-revisit-70s",
+      "name": "rtk-cached-run2",
+      "savedAt": "2026-12-19T14:34:14.830Z",
+      "lib": "rtk",
+      "config": "cached",
+      "run": 2,
+      "waitMs": 70000,
+      "mode": "mock",
+      "serverCache": false,
+      "firstVisit": {
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3335
+        },
+        "state": "full",
+        "length": 770,
+        "timeToFullTextMs": 3248.199999988079,
+        "httpRequests": 1,
+        "modelCalls": 1
+      },
+      "modelCallsDuringWait": 0,
+      "revisit": {
+        "firstCommitLength": 770,
+        "stateAtFirstCommit": "full",
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3
+        },
+        "finalState": "full",
+        "finalLength": 770,
+        "referenceLength": 770,
+        "finalEqualsFirstVisit": true,
+        "timeToFullTextMs": 0.9000000357627869,
+        "timeToFirstChunkMs": 0.9000000357627869,
+        "textLengthSequence": [
+          770
+        ],
+        "wentBackToEmpty": false
+      },
+      "extraModelCalls": 0,
+      "extraHttpRequests": 0,
+      "totals": {
+        "httpRequests": 1,
+        "modelCalls": 1,
+        "cacheHits": 0
+      },
+      "serverCalls": [
+        {
+          "n": 1,
+          "ticketId": "T-1001",
+          "startedAt": 2366360,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 55,
+          "endedAt": 2369651
+        }
+      ],
+      "usage": [
+        {
+          "ticketId": "T-1001",
+          "at": 2369652,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        }
+      ]
+    },
+    {
+      "suite": "t4-revisit-70s",
+      "name": "rtk-cached-run3",
+      "savedAt": "2026-12-19T14:35:28.673Z",
+      "lib": "rtk",
+      "config": "cached",
+      "run": 3,
+      "waitMs": 70000,
+      "mode": "mock",
+      "serverCache": false,
+      "firstVisit": {
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3337
+        },
+        "state": "full",
+        "length": 770,
+        "timeToFullTextMs": 3251.100000023842,
+        "httpRequests": 1,
+        "modelCalls": 1
+      },
+      "modelCallsDuringWait": 0,
+      "revisit": {
+        "firstCommitLength": 770,
+        "stateAtFirstCommit": "full",
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3
+        },
+        "finalState": "full",
+        "finalLength": 770,
+        "referenceLength": 770,
+        "finalEqualsFirstVisit": true,
+        "timeToFullTextMs": 0.800000011920929,
+        "timeToFirstChunkMs": 0.800000011920929,
+        "textLengthSequence": [
+          770
+        ],
+        "wentBackToEmpty": false
+      },
+      "extraModelCalls": 0,
+      "extraHttpRequests": 0,
+      "totals": {
+        "httpRequests": 1,
+        "modelCalls": 1,
+        "cacheHits": 0
+      },
+      "serverCalls": [
+        {
+          "n": 1,
+          "ticketId": "T-1001",
+          "startedAt": 2440206,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 55,
+          "endedAt": 2443505
+        }
+      ],
+      "usage": [
+        {
+          "ticketId": "T-1001",
+          "at": 2443506,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        }
+      ]
+    },
+    {
+      "suite": "t4-revisit-70s",
+      "name": "rtk-cached-run4",
+      "savedAt": "2026-12-19T14:36:42.541Z",
+      "lib": "rtk",
+      "config": "cached",
+      "run": 4,
+      "waitMs": 70000,
+      "mode": "mock",
+      "serverCache": false,
+      "firstVisit": {
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3357
+        },
+        "state": "full",
+        "length": 770,
+        "timeToFullTextMs": 3266.5,
+        "httpRequests": 1,
+        "modelCalls": 1
+      },
+      "modelCallsDuringWait": 0,
+      "revisit": {
+        "firstCommitLength": 770,
+        "stateAtFirstCommit": "full",
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3
+        },
+        "finalState": "full",
+        "finalLength": 770,
+        "referenceLength": 770,
+        "finalEqualsFirstVisit": true,
+        "timeToFullTextMs": 1,
+        "timeToFirstChunkMs": 1,
+        "textLengthSequence": [
+          770
+        ],
+        "wentBackToEmpty": false
+      },
+      "extraModelCalls": 0,
+      "extraHttpRequests": 0,
+      "totals": {
+        "httpRequests": 1,
+        "modelCalls": 1,
+        "cacheHits": 0
+      },
+      "serverCalls": [
+        {
+          "n": 1,
+          "ticketId": "T-1001",
+          "startedAt": 2514054,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 55,
+          "endedAt": 2517367
+        }
+      ],
+      "usage": [
+        {
+          "ticketId": "T-1001",
+          "at": 2517367,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        }
+      ]
+    },
+    {
+      "suite": "t4-revisit-70s",
+      "name": "rtk-cached-run5",
+      "savedAt": "2026-12-19T14:37:56.386Z",
+      "lib": "rtk",
+      "config": "cached",
+      "run": 5,
+      "waitMs": 70000,
+      "mode": "mock",
+      "serverCache": false,
+      "firstVisit": {
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3326
+        },
+        "state": "full",
+        "length": 770,
+        "timeToFullTextMs": 3255.199999988079,
+        "httpRequests": 1,
+        "modelCalls": 1
+      },
+      "modelCallsDuringWait": 0,
+      "revisit": {
+        "firstCommitLength": 770,
+        "stateAtFirstCommit": "full",
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3
+        },
+        "finalState": "full",
+        "finalLength": 770,
+        "referenceLength": 770,
+        "finalEqualsFirstVisit": true,
+        "timeToFullTextMs": 1,
+        "timeToFirstChunkMs": 1,
+        "textLengthSequence": [
+          770
+        ],
+        "wentBackToEmpty": false
+      },
+      "extraModelCalls": 0,
+      "extraHttpRequests": 0,
+      "totals": {
+        "httpRequests": 1,
+        "modelCalls": 1,
+        "cacheHits": 0
+      },
+      "serverCalls": [
+        {
+          "n": 1,
+          "ticketId": "T-1001",
+          "startedAt": 2587917,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 55,
+          "endedAt": 2591218
+        }
+      ],
+      "usage": [
+        {
+          "ticketId": "T-1001",
+          "at": 2591218,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        }
+      ]
+    },
+    {
+      "suite": "t4-revisit-70s",
+      "name": "rtk-default-run1",
+      "savedAt": "2026-12-19T14:26:38.334Z",
+      "lib": "rtk",
+      "config": "default",
+      "run": 1,
+      "waitMs": 70000,
+      "mode": "mock",
+      "serverCache": false,
+      "firstVisit": {
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3345
+        },
+        "state": "full",
+        "length": 770,
+        "timeToFullTextMs": 3262.7000000476837,
+        "httpRequests": 1,
+        "modelCalls": 1
+      },
+      "modelCallsDuringWait": 0,
+      "revisit": {
+        "firstCommitLength": 0,
+        "stateAtFirstCommit": "empty",
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3314
+        },
+        "finalState": "full",
+        "finalLength": 770,
+        "referenceLength": 770,
+        "finalEqualsFirstVisit": true,
+        "timeToFullTextMs": 3263.300000011921,
+        "timeToFirstChunkMs": 64.80000001192093,
+        "textLengthSequence": [
+          0,
+          9,
+          13,
+          22,
+          30,
+          32,
+          40,
+          45,
+          53,
+          59,
+          61,
+          68,
+          75,
+          78,
+          82,
+          87,
+          91,
+          94,
+          98,
+          107,
+          114,
+          119,
+          123,
+          129,
+          140,
+          145,
+          153,
+          159,
+          163,
+          171,
+          184,
+          191,
+          201,
+          205,
+          210,
+          219,
+          223,
+          233,
+          237,
+          244,
+          252,
+          259,
+          267,
+          276,
+          280,
+          286,
+          290,
+          292,
+          308,
+          314,
+          319,
+          325,
+          327,
+          334,
+          343,
+          353,
+          356,
+          362,
+          367,
+          371,
+          374,
+          377,
+          388,
+          391,
+          397,
+          405,
+          411,
+          416,
+          420,
+          422,
+          436,
+          445,
+          453,
+          458,
+          461,
+          472,
+          476,
+          489,
+          499,
+          508,
+          512,
+          515,
+          523,
+          527,
+          536,
+          544,
+          548,
+          556,
+          562,
+          565,
+          574,
+          578,
+          586,
+          590,
+          595,
+          601,
+          607,
+          612,
+          616,
+          623,
+          630,
+          640,
+          650,
+          656,
+          666,
+          671,
+          677,
+          689,
+          696,
+          700,
+          706,
+          713,
+          717,
+          725,
+          734,
+          738,
+          745,
+          748,
+          752,
+          759,
+          770
+        ],
+        "wentBackToEmpty": false
+      },
+      "extraModelCalls": 1,
+      "extraHttpRequests": 1,
+      "totals": {
+        "httpRequests": 2,
+        "modelCalls": 2,
+        "cacheHits": 0
+      },
+      "serverCalls": [
+        {
+          "n": 1,
+          "ticketId": "T-1001",
+          "startedAt": 1906538,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 54,
+          "endedAt": 1909839
+        },
+        {
+          "n": 2,
+          "ticketId": "T-1001",
+          "startedAt": 1979946,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 56,
+          "endedAt": 1983244
+        }
+      ],
+      "usage": [
+        {
+          "ticketId": "T-1001",
+          "at": 1909839,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        },
+        {
+          "ticketId": "T-1001",
+          "at": 1983245,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        }
+      ]
+    },
+    {
+      "suite": "t4-revisit-70s",
+      "name": "rtk-default-run2",
+      "savedAt": "2026-12-19T14:27:55.537Z",
+      "lib": "rtk",
+      "config": "default",
+      "run": 2,
+      "waitMs": 70000,
+      "mode": "mock",
+      "serverCache": false,
+      "firstVisit": {
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3338
+        },
+        "state": "full",
+        "length": 770,
+        "timeToFullTextMs": 3248.300000011921,
+        "httpRequests": 1,
+        "modelCalls": 1
+      },
+      "modelCallsDuringWait": 0,
+      "revisit": {
+        "firstCommitLength": 0,
+        "stateAtFirstCommit": "empty",
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3354
+        },
+        "finalState": "full",
+        "finalLength": 770,
+        "referenceLength": 770,
+        "finalEqualsFirstVisit": true,
+        "timeToFullTextMs": 3264.399999976158,
+        "timeToFirstChunkMs": 64.5,
+        "textLengthSequence": [
+          0,
+          9,
+          13,
+          22,
+          30,
+          32,
+          40,
+          45,
+          53,
+          59,
+          61,
+          68,
+          75,
+          78,
+          82,
+          87,
+          91,
+          94,
+          98,
+          107,
+          114,
+          119,
+          123,
+          129,
+          140,
+          145,
+          153,
+          159,
+          163,
+          171,
+          184,
+          191,
+          201,
+          205,
+          210,
+          219,
+          223,
+          233,
+          237,
+          244,
+          252,
+          259,
+          267,
+          276,
+          280,
+          286,
+          290,
+          292,
+          308,
+          314,
+          319,
+          325,
+          327,
+          334,
+          343,
+          353,
+          356,
+          362,
+          367,
+          371,
+          374,
+          377,
+          388,
+          391,
+          397,
+          405,
+          411,
+          416,
+          420,
+          422,
+          436,
+          445,
+          453,
+          458,
+          461,
+          472,
+          476,
+          489,
+          499,
+          508,
+          512,
+          515,
+          523,
+          527,
+          536,
+          544,
+          548,
+          556,
+          562,
+          565,
+          574,
+          578,
+          586,
+          590,
+          595,
+          601,
+          607,
+          612,
+          616,
+          623,
+          630,
+          640,
+          650,
+          656,
+          666,
+          671,
+          677,
+          689,
+          696,
+          700,
+          706,
+          713,
+          717,
+          725,
+          734,
+          738,
+          745,
+          748,
+          752,
+          759,
+          770
+        ],
+        "wentBackToEmpty": false
+      },
+      "extraModelCalls": 1,
+      "extraHttpRequests": 1,
+      "totals": {
+        "httpRequests": 2,
+        "modelCalls": 2,
+        "cacheHits": 0
+      },
+      "serverCalls": [
+        {
+          "n": 1,
+          "ticketId": "T-1001",
+          "startedAt": 1983710,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 55,
+          "endedAt": 1987000
+        },
+        {
+          "n": 2,
+          "ticketId": "T-1001",
+          "startedAt": 2057107,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 56,
+          "endedAt": 2060411
+        }
+      ],
+      "usage": [
+        {
+          "ticketId": "T-1001",
+          "at": 1987000,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        },
+        {
+          "ticketId": "T-1001",
+          "at": 2060412,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        }
+      ]
+    },
+    {
+      "suite": "t4-revisit-70s",
+      "name": "rtk-default-run3",
+      "savedAt": "2026-12-19T14:29:12.735Z",
+      "lib": "rtk",
+      "config": "default",
+      "run": 3,
+      "waitMs": 70000,
+      "mode": "mock",
+      "serverCache": false,
+      "firstVisit": {
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3337
+        },
+        "state": "full",
+        "length": 770,
+        "timeToFullTextMs": 3264.699999988079,
+        "httpRequests": 1,
+        "modelCalls": 1
+      },
+      "modelCallsDuringWait": 0,
+      "revisit": {
+        "firstCommitLength": 0,
+        "stateAtFirstCommit": "empty",
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3339
+        },
+        "finalState": "full",
+        "finalLength": 770,
+        "referenceLength": 770,
+        "finalEqualsFirstVisit": true,
+        "timeToFullTextMs": 3254.699999988079,
+        "timeToFirstChunkMs": 62.40000003576279,
+        "textLengthSequence": [
+          0,
+          9,
+          13,
+          22,
+          30,
+          32,
+          40,
+          45,
+          53,
+          59,
+          61,
+          68,
+          75,
+          78,
+          82,
+          87,
+          91,
+          94,
+          98,
+          107,
+          114,
+          119,
+          123,
+          129,
+          140,
+          145,
+          153,
+          159,
+          163,
+          171,
+          184,
+          191,
+          201,
+          205,
+          210,
+          219,
+          223,
+          233,
+          237,
+          244,
+          252,
+          259,
+          267,
+          276,
+          280,
+          286,
+          290,
+          292,
+          308,
+          314,
+          319,
+          325,
+          327,
+          334,
+          343,
+          353,
+          356,
+          362,
+          367,
+          371,
+          374,
+          377,
+          388,
+          391,
+          397,
+          405,
+          411,
+          416,
+          420,
+          422,
+          436,
+          445,
+          453,
+          458,
+          461,
+          472,
+          476,
+          489,
+          499,
+          508,
+          512,
+          515,
+          523,
+          527,
+          536,
+          544,
+          548,
+          556,
+          562,
+          565,
+          574,
+          578,
+          586,
+          590,
+          595,
+          601,
+          607,
+          612,
+          616,
+          623,
+          630,
+          640,
+          650,
+          656,
+          666,
+          671,
+          677,
+          689,
+          696,
+          700,
+          706,
+          713,
+          717,
+          725,
+          734,
+          738,
+          745,
+          748,
+          752,
+          759,
+          770
+        ],
+        "wentBackToEmpty": false
+      },
+      "extraModelCalls": 1,
+      "extraHttpRequests": 1,
+      "totals": {
+        "httpRequests": 2,
+        "modelCalls": 2,
+        "cacheHits": 0
+      },
+      "serverCalls": [
+        {
+          "n": 1,
+          "ticketId": "T-1001",
+          "startedAt": 2060922,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 56,
+          "endedAt": 2064234
+        },
+        {
+          "n": 2,
+          "ticketId": "T-1001",
+          "startedAt": 2134321,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 55,
+          "endedAt": 2137623
+        }
+      ],
+      "usage": [
+        {
+          "ticketId": "T-1001",
+          "at": 2064234,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        },
+        {
+          "ticketId": "T-1001",
+          "at": 2137623,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        }
+      ]
+    },
+    {
+      "suite": "t4-revisit-70s",
+      "name": "rtk-default-run4",
+      "savedAt": "2026-12-19T14:30:29.953Z",
+      "lib": "rtk",
+      "config": "default",
+      "run": 4,
+      "waitMs": 70000,
+      "mode": "mock",
+      "serverCache": false,
+      "firstVisit": {
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3346
+        },
+        "state": "full",
+        "length": 770,
+        "timeToFullTextMs": 3266,
+        "httpRequests": 1,
+        "modelCalls": 1
+      },
+      "modelCallsDuringWait": 0,
+      "revisit": {
+        "firstCommitLength": 0,
+        "stateAtFirstCommit": "empty",
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3343
+        },
+        "finalState": "full",
+        "finalLength": 770,
+        "referenceLength": 770,
+        "finalEqualsFirstVisit": true,
+        "timeToFullTextMs": 3257.699999988079,
+        "timeToFirstChunkMs": 63,
+        "textLengthSequence": [
+          0,
+          9,
+          13,
+          22,
+          30,
+          32,
+          40,
+          45,
+          53,
+          59,
+          61,
+          68,
+          75,
+          78,
+          82,
+          87,
+          91,
+          94,
+          98,
+          107,
+          114,
+          119,
+          123,
+          129,
+          140,
+          145,
+          153,
+          159,
+          163,
+          171,
+          184,
+          191,
+          201,
+          205,
+          210,
+          219,
+          223,
+          233,
+          237,
+          244,
+          252,
+          259,
+          267,
+          276,
+          280,
+          286,
+          290,
+          292,
+          308,
+          314,
+          319,
+          325,
+          327,
+          334,
+          343,
+          353,
+          356,
+          362,
+          367,
+          371,
+          374,
+          377,
+          388,
+          391,
+          397,
+          405,
+          411,
+          416,
+          420,
+          422,
+          436,
+          445,
+          453,
+          458,
+          461,
+          472,
+          476,
+          489,
+          499,
+          508,
+          512,
+          515,
+          523,
+          527,
+          536,
+          544,
+          548,
+          556,
+          562,
+          565,
+          574,
+          578,
+          586,
+          590,
+          595,
+          601,
+          607,
+          612,
+          616,
+          623,
+          630,
+          640,
+          650,
+          656,
+          666,
+          671,
+          677,
+          689,
+          696,
+          700,
+          706,
+          713,
+          717,
+          725,
+          734,
+          738,
+          745,
+          748,
+          752,
+          759,
+          770
+        ],
+        "wentBackToEmpty": false
+      },
+      "extraModelCalls": 1,
+      "extraHttpRequests": 1,
+      "totals": {
+        "httpRequests": 2,
+        "modelCalls": 2,
+        "cacheHits": 0
+      },
+      "serverCalls": [
+        {
+          "n": 1,
+          "ticketId": "T-1001",
+          "startedAt": 2138118,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 56,
+          "endedAt": 2141415
+        },
+        {
+          "n": 2,
+          "ticketId": "T-1001",
+          "startedAt": 2211534,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 56,
+          "endedAt": 2214839
+        }
+      ],
+      "usage": [
+        {
+          "ticketId": "T-1001",
+          "at": 2141416,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        },
+        {
+          "ticketId": "T-1001",
+          "at": 2214840,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        }
+      ]
+    },
+    {
+      "suite": "t4-revisit-70s",
+      "name": "rtk-default-run5",
+      "savedAt": "2026-12-19T14:31:47.137Z",
+      "lib": "rtk",
+      "config": "default",
+      "run": 5,
+      "waitMs": 70000,
+      "mode": "mock",
+      "serverCache": false,
+      "firstVisit": {
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3314
+        },
+        "state": "full",
+        "length": 770,
+        "timeToFullTextMs": 3248,
+        "httpRequests": 1,
+        "modelCalls": 1
+      },
+      "modelCallsDuringWait": 0,
+      "revisit": {
+        "firstCommitLength": 0,
+        "stateAtFirstCommit": "empty",
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3349
+        },
+        "finalState": "full",
+        "finalLength": 770,
+        "referenceLength": 770,
+        "finalEqualsFirstVisit": true,
+        "timeToFullTextMs": 3256.600000023842,
+        "timeToFirstChunkMs": 64.30000001192093,
+        "textLengthSequence": [
+          0,
+          9,
+          13,
+          22,
+          30,
+          32,
+          40,
+          45,
+          53,
+          59,
+          61,
+          68,
+          75,
+          78,
+          82,
+          87,
+          91,
+          94,
+          98,
+          107,
+          114,
+          119,
+          123,
+          129,
+          140,
+          145,
+          153,
+          159,
+          163,
+          171,
+          184,
+          191,
+          201,
+          205,
+          210,
+          219,
+          223,
+          233,
+          237,
+          244,
+          252,
+          259,
+          267,
+          276,
+          280,
+          286,
+          290,
+          292,
+          308,
+          314,
+          319,
+          325,
+          327,
+          334,
+          343,
+          353,
+          356,
+          362,
+          367,
+          371,
+          374,
+          377,
+          388,
+          391,
+          397,
+          405,
+          411,
+          416,
+          420,
+          422,
+          436,
+          445,
+          453,
+          458,
+          461,
+          472,
+          476,
+          489,
+          499,
+          508,
+          512,
+          515,
+          523,
+          527,
+          536,
+          544,
+          548,
+          556,
+          562,
+          565,
+          574,
+          578,
+          586,
+          590,
+          595,
+          601,
+          607,
+          612,
+          616,
+          623,
+          630,
+          640,
+          650,
+          656,
+          666,
+          671,
+          677,
+          689,
+          696,
+          700,
+          706,
+          713,
+          717,
+          725,
+          734,
+          738,
+          745,
+          748,
+          752,
+          759,
+          770
+        ],
+        "wentBackToEmpty": false
+      },
+      "extraModelCalls": 1,
+      "extraHttpRequests": 1,
+      "totals": {
+        "httpRequests": 2,
+        "modelCalls": 2,
+        "cacheHits": 0
+      },
+      "serverCalls": [
+        {
+          "n": 1,
+          "ticketId": "T-1001",
+          "startedAt": 2215333,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 56,
+          "endedAt": 2218625
+        },
+        {
+          "n": 2,
+          "ticketId": "T-1001",
+          "startedAt": 2288715,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 55,
+          "endedAt": 2292019
+        }
+      ],
+      "usage": [
+        {
+          "ticketId": "T-1001",
+          "at": 2218625,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        },
+        {
+          "ticketId": "T-1001",
+          "at": 2292019,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        }
+      ]
+    },
+    {
+      "suite": "t4-revisit-70s",
+      "name": "swr-cached-run1",
+      "savedAt": "2026-12-19T14:13:59.498Z",
+      "lib": "swr",
+      "config": "cached",
+      "run": 1,
+      "waitMs": 70000,
+      "mode": "mock",
+      "serverCache": false,
+      "firstVisit": {
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3333
+        },
+        "state": "full",
+        "length": 770,
+        "timeToFullTextMs": 3244.2000000476837,
+        "httpRequests": 1,
+        "modelCalls": 1
+      },
+      "modelCallsDuringWait": 0,
+      "revisit": {
+        "firstCommitLength": 770,
+        "stateAtFirstCommit": "full",
+        "settled": {
+          "reason": "quiet",
+          "waitedMs": 4271
+        },
+        "finalState": "longer-than-full",
+        "finalLength": 1540,
+        "referenceLength": 770,
+        "finalEqualsFirstVisit": false,
+        "timeToFullTextMs": 3258.099999964237,
+        "timeToFirstChunkMs": 0.8999999761581421,
+        "textLengthSequence": [
+          770,
+          779,
+          783,
+          792,
+          800,
+          802,
+          810,
+          815,
+          823,
+          829,
+          831,
+          838,
+          845,
+          848,
+          852,
+          857,
+          861,
+          864,
+          868,
+          877,
+          884,
+          889,
+          893,
+          899,
+          910,
+          915,
+          923,
+          929,
+          933,
+          941,
+          954,
+          961,
+          971,
+          975,
+          980,
+          989,
+          993,
+          1003,
+          1007,
+          1014,
+          1022,
+          1029,
+          1037,
+          1046,
+          1050,
+          1056,
+          1060,
+          1062,
+          1078,
+          1084,
+          1089,
+          1095,
+          1097,
+          1104,
+          1113,
+          1123,
+          1126,
+          1132,
+          1137,
+          1141,
+          1144,
+          1147,
+          1158,
+          1161,
+          1167,
+          1175,
+          1181,
+          1186,
+          1190,
+          1192,
+          1206,
+          1215,
+          1223,
+          1228,
+          1231,
+          1242,
+          1246,
+          1259,
+          1269,
+          1278,
+          1282,
+          1285,
+          1293,
+          1297,
+          1306,
+          1314,
+          1318,
+          1326,
+          1332,
+          1335,
+          1344,
+          1348,
+          1356,
+          1360,
+          1365,
+          1371,
+          1377,
+          1382,
+          1386,
+          1393,
+          1400,
+          1410,
+          1420,
+          1426,
+          1436,
+          1441,
+          1447,
+          1459,
+          1466,
+          1470,
+          1476,
+          1483,
+          1487,
+          1495,
+          1504,
+          1508,
+          1515,
+          1518,
+          1522,
+          1529,
+          1540
+        ],
+        "wentBackToEmpty": false
+      },
+      "extraModelCalls": 1,
+      "extraHttpRequests": 1,
+      "totals": {
+        "httpRequests": 2,
+        "modelCalls": 2,
+        "cacheHits": 0
+      },
+      "serverCalls": [
+        {
+          "n": 1,
+          "ticketId": "T-1001",
+          "startedAt": 1146750,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 56,
+          "endedAt": 1150044
+        },
+        {
+          "n": 2,
+          "ticketId": "T-1001",
+          "startedAt": 1220149,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 55,
+          "endedAt": 1223454
+        }
+      ],
+      "usage": [
+        {
+          "ticketId": "T-1001",
+          "at": 1150045,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        },
+        {
+          "ticketId": "T-1001",
+          "at": 1223455,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        }
+      ]
+    },
+    {
+      "suite": "t4-revisit-70s",
+      "name": "swr-cached-run2",
+      "savedAt": "2026-12-19T14:15:17.617Z",
+      "lib": "swr",
+      "config": "cached",
+      "run": 2,
+      "waitMs": 70000,
+      "mode": "mock",
+      "serverCache": false,
+      "firstVisit": {
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3314
+        },
+        "state": "full",
+        "length": 770,
+        "timeToFullTextMs": 3249.099999964237,
+        "httpRequests": 1,
+        "modelCalls": 1
+      },
+      "modelCallsDuringWait": 0,
+      "revisit": {
+        "firstCommitLength": 770,
+        "stateAtFirstCommit": "full",
+        "settled": {
+          "reason": "quiet",
+          "waitedMs": 4280
+        },
+        "finalState": "longer-than-full",
+        "finalLength": 1540,
+        "referenceLength": 770,
+        "finalEqualsFirstVisit": false,
+        "timeToFullTextMs": 3255.399999976158,
+        "timeToFirstChunkMs": 0.8999999761581421,
+        "textLengthSequence": [
+          770,
+          779,
+          783,
+          792,
+          800,
+          802,
+          810,
+          815,
+          823,
+          829,
+          831,
+          838,
+          845,
+          848,
+          852,
+          857,
+          861,
+          864,
+          868,
+          877,
+          884,
+          889,
+          893,
+          899,
+          910,
+          915,
+          923,
+          929,
+          933,
+          941,
+          954,
+          961,
+          971,
+          975,
+          980,
+          989,
+          993,
+          1003,
+          1007,
+          1014,
+          1022,
+          1029,
+          1037,
+          1046,
+          1050,
+          1056,
+          1060,
+          1062,
+          1078,
+          1084,
+          1089,
+          1095,
+          1097,
+          1104,
+          1113,
+          1123,
+          1126,
+          1132,
+          1137,
+          1141,
+          1144,
+          1147,
+          1158,
+          1161,
+          1167,
+          1175,
+          1181,
+          1186,
+          1190,
+          1192,
+          1206,
+          1215,
+          1223,
+          1228,
+          1231,
+          1242,
+          1246,
+          1259,
+          1269,
+          1278,
+          1282,
+          1285,
+          1293,
+          1297,
+          1306,
+          1314,
+          1318,
+          1326,
+          1332,
+          1335,
+          1344,
+          1348,
+          1356,
+          1360,
+          1365,
+          1371,
+          1377,
+          1382,
+          1386,
+          1393,
+          1400,
+          1410,
+          1420,
+          1426,
+          1436,
+          1441,
+          1447,
+          1459,
+          1466,
+          1470,
+          1476,
+          1483,
+          1487,
+          1495,
+          1504,
+          1508,
+          1515,
+          1518,
+          1522,
+          1529,
+          1540
+        ],
+        "wentBackToEmpty": false
+      },
+      "extraModelCalls": 1,
+      "extraHttpRequests": 1,
+      "totals": {
+        "httpRequests": 2,
+        "modelCalls": 2,
+        "cacheHits": 0
+      },
+      "serverCalls": [
+        {
+          "n": 1,
+          "ticketId": "T-1001",
+          "startedAt": 1224880,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 55,
+          "endedAt": 1228178
+        },
+        {
+          "n": 2,
+          "ticketId": "T-1001",
+          "startedAt": 1298263,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 56,
+          "endedAt": 1301564
+        }
+      ],
+      "usage": [
+        {
+          "ticketId": "T-1001",
+          "at": 1228179,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        },
+        {
+          "ticketId": "T-1001",
+          "at": 1301564,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        }
+      ]
+    },
+    {
+      "suite": "t4-revisit-70s",
+      "name": "swr-cached-run3",
+      "savedAt": "2026-12-19T14:16:35.698Z",
+      "lib": "swr",
+      "config": "cached",
+      "run": 3,
+      "waitMs": 70000,
+      "mode": "mock",
+      "serverCache": false,
+      "firstVisit": {
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3305
+        },
+        "state": "full",
+        "length": 770,
+        "timeToFullTextMs": 3247.199999988079,
+        "httpRequests": 1,
+        "modelCalls": 1
+      },
+      "modelCallsDuringWait": 0,
+      "revisit": {
+        "firstCommitLength": 770,
+        "stateAtFirstCommit": "full",
+        "settled": {
+          "reason": "quiet",
+          "waitedMs": 4262
+        },
+        "finalState": "longer-than-full",
+        "finalLength": 1540,
+        "referenceLength": 770,
+        "finalEqualsFirstVisit": false,
+        "timeToFullTextMs": 3247.300000011921,
+        "timeToFirstChunkMs": 0.800000011920929,
+        "textLengthSequence": [
+          770,
+          779,
+          783,
+          792,
+          800,
+          802,
+          810,
+          815,
+          823,
+          829,
+          831,
+          838,
+          845,
+          848,
+          852,
+          857,
+          861,
+          864,
+          868,
+          877,
+          884,
+          889,
+          893,
+          899,
+          910,
+          915,
+          923,
+          929,
+          933,
+          941,
+          954,
+          961,
+          971,
+          975,
+          980,
+          989,
+          993,
+          1003,
+          1007,
+          1014,
+          1022,
+          1029,
+          1037,
+          1046,
+          1050,
+          1056,
+          1060,
+          1062,
+          1078,
+          1084,
+          1089,
+          1095,
+          1097,
+          1104,
+          1113,
+          1123,
+          1126,
+          1132,
+          1137,
+          1141,
+          1144,
+          1147,
+          1158,
+          1161,
+          1167,
+          1175,
+          1181,
+          1186,
+          1190,
+          1192,
+          1206,
+          1215,
+          1223,
+          1228,
+          1231,
+          1242,
+          1246,
+          1259,
+          1269,
+          1278,
+          1282,
+          1285,
+          1293,
+          1297,
+          1306,
+          1314,
+          1318,
+          1326,
+          1332,
+          1335,
+          1344,
+          1348,
+          1356,
+          1360,
+          1365,
+          1371,
+          1377,
+          1382,
+          1386,
+          1393,
+          1400,
+          1410,
+          1420,
+          1426,
+          1436,
+          1441,
+          1447,
+          1459,
+          1466,
+          1470,
+          1476,
+          1483,
+          1487,
+          1495,
+          1504,
+          1508,
+          1515,
+          1518,
+          1522,
+          1529,
+          1540
+        ],
+        "wentBackToEmpty": false
+      },
+      "extraModelCalls": 1,
+      "extraHttpRequests": 1,
+      "totals": {
+        "httpRequests": 2,
+        "modelCalls": 2,
+        "cacheHits": 0
+      },
+      "serverCalls": [
+        {
+          "n": 1,
+          "ticketId": "T-1001",
+          "startedAt": 1302994,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 55,
+          "endedAt": 1306289
+        },
+        {
+          "n": 2,
+          "ticketId": "T-1001",
+          "startedAt": 1376358,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 56,
+          "endedAt": 1379653
+        }
+      ],
+      "usage": [
+        {
+          "ticketId": "T-1001",
+          "at": 1306290,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        },
+        {
+          "ticketId": "T-1001",
+          "at": 1379654,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        }
+      ]
+    },
+    {
+      "suite": "t4-revisit-70s",
+      "name": "swr-cached-run4",
+      "savedAt": "2026-12-19T14:17:53.850Z",
+      "lib": "swr",
+      "config": "cached",
+      "run": 4,
+      "waitMs": 70000,
+      "mode": "mock",
+      "serverCache": false,
+      "firstVisit": {
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3338
+        },
+        "state": "full",
+        "length": 770,
+        "timeToFullTextMs": 3250.199999988079,
+        "httpRequests": 1,
+        "modelCalls": 1
+      },
+      "modelCallsDuringWait": 0,
+      "revisit": {
+        "firstCommitLength": 770,
+        "stateAtFirstCommit": "full",
+        "settled": {
+          "reason": "quiet",
+          "waitedMs": 4283
+        },
+        "finalState": "longer-than-full",
+        "finalLength": 1540,
+        "referenceLength": 770,
+        "finalEqualsFirstVisit": false,
+        "timeToFullTextMs": 3256,
+        "timeToFirstChunkMs": 0.6000000238418579,
+        "textLengthSequence": [
+          770,
+          779,
+          783,
+          792,
+          800,
+          802,
+          810,
+          815,
+          823,
+          829,
+          831,
+          838,
+          845,
+          848,
+          852,
+          857,
+          861,
+          864,
+          868,
+          877,
+          884,
+          889,
+          893,
+          899,
+          910,
+          915,
+          923,
+          929,
+          933,
+          941,
+          954,
+          961,
+          971,
+          975,
+          980,
+          989,
+          993,
+          1003,
+          1007,
+          1014,
+          1022,
+          1029,
+          1037,
+          1046,
+          1050,
+          1056,
+          1060,
+          1062,
+          1078,
+          1084,
+          1089,
+          1095,
+          1097,
+          1104,
+          1113,
+          1123,
+          1126,
+          1132,
+          1137,
+          1141,
+          1144,
+          1147,
+          1158,
+          1161,
+          1167,
+          1175,
+          1181,
+          1186,
+          1190,
+          1192,
+          1206,
+          1215,
+          1223,
+          1228,
+          1231,
+          1242,
+          1246,
+          1259,
+          1269,
+          1278,
+          1282,
+          1285,
+          1293,
+          1297,
+          1306,
+          1314,
+          1318,
+          1326,
+          1332,
+          1335,
+          1344,
+          1348,
+          1356,
+          1360,
+          1365,
+          1371,
+          1377,
+          1382,
+          1386,
+          1393,
+          1400,
+          1410,
+          1420,
+          1426,
+          1436,
+          1441,
+          1447,
+          1459,
+          1466,
+          1470,
+          1476,
+          1483,
+          1487,
+          1495,
+          1504,
+          1508,
+          1515,
+          1518,
+          1522,
+          1529,
+          1540
+        ],
+        "wentBackToEmpty": false
+      },
+      "extraModelCalls": 1,
+      "extraHttpRequests": 1,
+      "totals": {
+        "httpRequests": 2,
+        "modelCalls": 2,
+        "cacheHits": 0
+      },
+      "serverCalls": [
+        {
+          "n": 1,
+          "ticketId": "T-1001",
+          "startedAt": 1381074,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 56,
+          "endedAt": 1384373
+        },
+        {
+          "n": 2,
+          "ticketId": "T-1001",
+          "startedAt": 1454489,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 55,
+          "endedAt": 1457791
+        }
+      ],
+      "usage": [
+        {
+          "ticketId": "T-1001",
+          "at": 1384374,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        },
+        {
+          "ticketId": "T-1001",
+          "at": 1457792,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        }
+      ]
+    },
+    {
+      "suite": "t4-revisit-70s",
+      "name": "swr-cached-run5",
+      "savedAt": "2026-12-19T14:19:11.951Z",
+      "lib": "swr",
+      "config": "cached",
+      "run": 5,
+      "waitMs": 70000,
+      "mode": "mock",
+      "serverCache": false,
+      "firstVisit": {
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3329
+        },
+        "state": "full",
+        "length": 770,
+        "timeToFullTextMs": 3246.800000011921,
+        "httpRequests": 1,
+        "modelCalls": 1
+      },
+      "modelCallsDuringWait": 0,
+      "revisit": {
+        "firstCommitLength": 770,
+        "stateAtFirstCommit": "full",
+        "settled": {
+          "reason": "quiet",
+          "waitedMs": 4258
+        },
+        "finalState": "longer-than-full",
+        "finalLength": 1540,
+        "referenceLength": 770,
+        "finalEqualsFirstVisit": false,
+        "timeToFullTextMs": 3247,
+        "timeToFirstChunkMs": 0.699999988079071,
+        "textLengthSequence": [
+          770,
+          779,
+          783,
+          792,
+          800,
+          802,
+          810,
+          815,
+          823,
+          829,
+          831,
+          838,
+          845,
+          848,
+          852,
+          857,
+          861,
+          864,
+          868,
+          877,
+          884,
+          889,
+          893,
+          899,
+          910,
+          915,
+          923,
+          929,
+          933,
+          941,
+          954,
+          961,
+          971,
+          975,
+          980,
+          989,
+          993,
+          1003,
+          1007,
+          1014,
+          1022,
+          1029,
+          1037,
+          1046,
+          1050,
+          1056,
+          1060,
+          1062,
+          1078,
+          1084,
+          1089,
+          1095,
+          1097,
+          1104,
+          1113,
+          1123,
+          1126,
+          1132,
+          1137,
+          1141,
+          1144,
+          1147,
+          1158,
+          1161,
+          1167,
+          1175,
+          1181,
+          1186,
+          1190,
+          1192,
+          1206,
+          1215,
+          1223,
+          1228,
+          1231,
+          1242,
+          1246,
+          1259,
+          1269,
+          1278,
+          1282,
+          1285,
+          1293,
+          1297,
+          1306,
+          1314,
+          1318,
+          1326,
+          1332,
+          1335,
+          1344,
+          1348,
+          1356,
+          1360,
+          1365,
+          1371,
+          1377,
+          1382,
+          1386,
+          1393,
+          1400,
+          1410,
+          1420,
+          1426,
+          1436,
+          1441,
+          1447,
+          1459,
+          1466,
+          1470,
+          1476,
+          1483,
+          1487,
+          1495,
+          1504,
+          1508,
+          1515,
+          1518,
+          1522,
+          1529,
+          1540
+        ],
+        "wentBackToEmpty": false
+      },
+      "extraModelCalls": 1,
+      "extraHttpRequests": 1,
+      "totals": {
+        "httpRequests": 2,
+        "modelCalls": 2,
+        "cacheHits": 0
+      },
+      "serverCalls": [
+        {
+          "n": 1,
+          "ticketId": "T-1001",
+          "startedAt": 1459220,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 53,
+          "endedAt": 1462514
+        },
+        {
+          "n": 2,
+          "ticketId": "T-1001",
+          "startedAt": 1532617,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 54,
+          "endedAt": 1535913
+        }
+      ],
+      "usage": [
+        {
+          "ticketId": "T-1001",
+          "at": 1462514,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        },
+        {
+          "ticketId": "T-1001",
+          "at": 1535914,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        }
+      ]
+    },
+    {
+      "suite": "t4-revisit-70s",
+      "name": "swr-default-run1",
+      "savedAt": "2026-12-19T14:07:28.878Z",
+      "lib": "swr",
+      "config": "default",
+      "run": 1,
+      "waitMs": 70000,
+      "mode": "mock",
+      "serverCache": false,
+      "firstVisit": {
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3331
+        },
+        "state": "full",
+        "length": 770,
+        "timeToFullTextMs": 3251.899999976158,
+        "httpRequests": 1,
+        "modelCalls": 1
+      },
+      "modelCallsDuringWait": 0,
+      "revisit": {
+        "firstCommitLength": 770,
+        "stateAtFirstCommit": "full",
+        "settled": {
+          "reason": "quiet",
+          "waitedMs": 4296
+        },
+        "finalState": "longer-than-full",
+        "finalLength": 1540,
+        "referenceLength": 770,
+        "finalEqualsFirstVisit": false,
+        "timeToFullTextMs": 3257.900000035763,
+        "timeToFirstChunkMs": 1,
+        "textLengthSequence": [
+          770,
+          779,
+          783,
+          792,
+          800,
+          802,
+          810,
+          815,
+          823,
+          829,
+          831,
+          838,
+          845,
+          848,
+          852,
+          857,
+          861,
+          864,
+          868,
+          877,
+          884,
+          889,
+          893,
+          899,
+          910,
+          915,
+          923,
+          929,
+          933,
+          941,
+          954,
+          961,
+          971,
+          975,
+          980,
+          989,
+          993,
+          1003,
+          1007,
+          1014,
+          1022,
+          1029,
+          1037,
+          1046,
+          1050,
+          1056,
+          1060,
+          1062,
+          1078,
+          1084,
+          1089,
+          1095,
+          1097,
+          1104,
+          1113,
+          1123,
+          1126,
+          1132,
+          1137,
+          1141,
+          1144,
+          1147,
+          1158,
+          1161,
+          1167,
+          1175,
+          1181,
+          1186,
+          1190,
+          1192,
+          1206,
+          1215,
+          1223,
+          1228,
+          1231,
+          1242,
+          1246,
+          1259,
+          1269,
+          1278,
+          1282,
+          1285,
+          1293,
+          1297,
+          1306,
+          1314,
+          1318,
+          1326,
+          1332,
+          1335,
+          1344,
+          1348,
+          1356,
+          1360,
+          1365,
+          1371,
+          1377,
+          1382,
+          1386,
+          1393,
+          1400,
+          1410,
+          1420,
+          1426,
+          1436,
+          1441,
+          1447,
+          1459,
+          1466,
+          1470,
+          1476,
+          1483,
+          1487,
+          1495,
+          1504,
+          1508,
+          1515,
+          1518,
+          1522,
+          1529,
+          1540
+        ],
+        "wentBackToEmpty": false
+      },
+      "extraModelCalls": 1,
+      "extraHttpRequests": 1,
+      "totals": {
+        "httpRequests": 2,
+        "modelCalls": 2,
+        "cacheHits": 0
+      },
+      "serverCalls": [
+        {
+          "n": 1,
+          "ticketId": "T-1001",
+          "startedAt": 756106,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 54,
+          "endedAt": 759406
+        },
+        {
+          "n": 2,
+          "ticketId": "T-1001",
+          "startedAt": 829505,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 55,
+          "endedAt": 832810
+        }
+      ],
+      "usage": [
+        {
+          "ticketId": "T-1001",
+          "at": 759407,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        },
+        {
+          "ticketId": "T-1001",
+          "at": 832810,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        }
+      ]
+    },
+    {
+      "suite": "t4-revisit-70s",
+      "name": "swr-default-run2",
+      "savedAt": "2026-12-19T14:08:46.967Z",
+      "lib": "swr",
+      "config": "default",
+      "run": 2,
+      "waitMs": 70000,
+      "mode": "mock",
+      "serverCache": false,
+      "firstVisit": {
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3310
+        },
+        "state": "full",
+        "length": 770,
+        "timeToFullTextMs": 3252.300000011921,
+        "httpRequests": 1,
+        "modelCalls": 1
+      },
+      "modelCallsDuringWait": 0,
+      "revisit": {
+        "firstCommitLength": 770,
+        "stateAtFirstCommit": "full",
+        "settled": {
+          "reason": "quiet",
+          "waitedMs": 4274
+        },
+        "finalState": "longer-than-full",
+        "finalLength": 1540,
+        "referenceLength": 770,
+        "finalEqualsFirstVisit": false,
+        "timeToFullTextMs": 3252.600000023842,
+        "timeToFirstChunkMs": 0.800000011920929,
+        "textLengthSequence": [
+          770,
+          779,
+          783,
+          792,
+          800,
+          802,
+          810,
+          815,
+          823,
+          829,
+          831,
+          838,
+          845,
+          848,
+          852,
+          857,
+          861,
+          864,
+          868,
+          877,
+          884,
+          889,
+          893,
+          899,
+          910,
+          915,
+          923,
+          929,
+          933,
+          941,
+          954,
+          961,
+          971,
+          975,
+          980,
+          989,
+          993,
+          1003,
+          1007,
+          1014,
+          1022,
+          1029,
+          1037,
+          1046,
+          1050,
+          1056,
+          1060,
+          1062,
+          1078,
+          1084,
+          1089,
+          1095,
+          1097,
+          1104,
+          1113,
+          1123,
+          1126,
+          1132,
+          1137,
+          1141,
+          1144,
+          1147,
+          1158,
+          1161,
+          1167,
+          1175,
+          1181,
+          1186,
+          1190,
+          1192,
+          1206,
+          1215,
+          1223,
+          1228,
+          1231,
+          1242,
+          1246,
+          1259,
+          1269,
+          1278,
+          1282,
+          1285,
+          1293,
+          1297,
+          1306,
+          1314,
+          1318,
+          1326,
+          1332,
+          1335,
+          1344,
+          1348,
+          1356,
+          1360,
+          1365,
+          1371,
+          1377,
+          1382,
+          1386,
+          1393,
+          1400,
+          1410,
+          1420,
+          1426,
+          1436,
+          1441,
+          1447,
+          1459,
+          1466,
+          1470,
+          1476,
+          1483,
+          1487,
+          1495,
+          1504,
+          1508,
+          1515,
+          1518,
+          1522,
+          1529,
+          1540
+        ],
+        "wentBackToEmpty": false
+      },
+      "extraModelCalls": 1,
+      "extraHttpRequests": 1,
+      "totals": {
+        "httpRequests": 2,
+        "modelCalls": 2,
+        "cacheHits": 0
+      },
+      "serverCalls": [
+        {
+          "n": 1,
+          "ticketId": "T-1001",
+          "startedAt": 834235,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 56,
+          "endedAt": 837538
+        },
+        {
+          "n": 2,
+          "ticketId": "T-1001",
+          "startedAt": 907615,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 55,
+          "endedAt": 910917
+        }
+      ],
+      "usage": [
+        {
+          "ticketId": "T-1001",
+          "at": 837538,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        },
+        {
+          "ticketId": "T-1001",
+          "at": 910918,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        }
+      ]
+    },
+    {
+      "suite": "t4-revisit-70s",
+      "name": "swr-default-run3",
+      "savedAt": "2026-12-19T14:10:05.084Z",
+      "lib": "swr",
+      "config": "default",
+      "run": 3,
+      "waitMs": 70000,
+      "mode": "mock",
+      "serverCache": false,
+      "firstVisit": {
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3321
+        },
+        "state": "full",
+        "length": 770,
+        "timeToFullTextMs": 3251.399999976158,
+        "httpRequests": 1,
+        "modelCalls": 1
+      },
+      "modelCallsDuringWait": 0,
+      "revisit": {
+        "firstCommitLength": 770,
+        "stateAtFirstCommit": "full",
+        "settled": {
+          "reason": "quiet",
+          "waitedMs": 4248
+        },
+        "finalState": "longer-than-full",
+        "finalLength": 1540,
+        "referenceLength": 770,
+        "finalEqualsFirstVisit": false,
+        "timeToFullTextMs": 3253.7000000476837,
+        "timeToFirstChunkMs": 0.800000011920929,
+        "textLengthSequence": [
+          770,
+          779,
+          783,
+          792,
+          800,
+          802,
+          810,
+          815,
+          823,
+          829,
+          831,
+          838,
+          845,
+          848,
+          852,
+          857,
+          861,
+          864,
+          868,
+          877,
+          884,
+          889,
+          893,
+          899,
+          910,
+          915,
+          923,
+          929,
+          933,
+          941,
+          954,
+          961,
+          971,
+          975,
+          980,
+          989,
+          993,
+          1003,
+          1007,
+          1014,
+          1022,
+          1029,
+          1037,
+          1046,
+          1050,
+          1056,
+          1060,
+          1062,
+          1078,
+          1084,
+          1089,
+          1095,
+          1097,
+          1104,
+          1113,
+          1123,
+          1126,
+          1132,
+          1137,
+          1141,
+          1144,
+          1147,
+          1158,
+          1161,
+          1167,
+          1175,
+          1181,
+          1186,
+          1190,
+          1192,
+          1206,
+          1215,
+          1223,
+          1228,
+          1231,
+          1242,
+          1246,
+          1259,
+          1269,
+          1278,
+          1282,
+          1285,
+          1293,
+          1297,
+          1306,
+          1314,
+          1318,
+          1326,
+          1332,
+          1335,
+          1344,
+          1348,
+          1356,
+          1360,
+          1365,
+          1371,
+          1377,
+          1382,
+          1386,
+          1393,
+          1400,
+          1410,
+          1420,
+          1426,
+          1436,
+          1441,
+          1447,
+          1459,
+          1466,
+          1470,
+          1476,
+          1483,
+          1487,
+          1495,
+          1504,
+          1508,
+          1515,
+          1518,
+          1522,
+          1529,
+          1540
+        ],
+        "wentBackToEmpty": false
+      },
+      "extraModelCalls": 1,
+      "extraHttpRequests": 1,
+      "totals": {
+        "httpRequests": 2,
+        "modelCalls": 2,
+        "cacheHits": 0
+      },
+      "serverCalls": [
+        {
+          "n": 1,
+          "ticketId": "T-1001",
+          "startedAt": 912349,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 56,
+          "endedAt": 915648
+        },
+        {
+          "n": 2,
+          "ticketId": "T-1001",
+          "startedAt": 985759,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 56,
+          "endedAt": 989058
+        }
+      ],
+      "usage": [
+        {
+          "ticketId": "T-1001",
+          "at": 915649,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        },
+        {
+          "ticketId": "T-1001",
+          "at": 989058,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        }
+      ]
+    },
+    {
+      "suite": "t4-revisit-70s",
+      "name": "swr-default-run4",
+      "savedAt": "2026-12-19T14:11:23.241Z",
+      "lib": "swr",
+      "config": "default",
+      "run": 4,
+      "waitMs": 70000,
+      "mode": "mock",
+      "serverCache": false,
+      "firstVisit": {
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3346
+        },
+        "state": "full",
+        "length": 770,
+        "timeToFullTextMs": 3249.699999988079,
+        "httpRequests": 1,
+        "modelCalls": 1
+      },
+      "modelCallsDuringWait": 0,
+      "revisit": {
+        "firstCommitLength": 770,
+        "stateAtFirstCommit": "full",
+        "settled": {
+          "reason": "quiet",
+          "waitedMs": 4293
+        },
+        "finalState": "longer-than-full",
+        "finalLength": 1540,
+        "referenceLength": 770,
+        "finalEqualsFirstVisit": false,
+        "timeToFullTextMs": 3248.699999988079,
+        "timeToFirstChunkMs": 0.8999999761581421,
+        "textLengthSequence": [
+          770,
+          779,
+          783,
+          792,
+          800,
+          802,
+          810,
+          815,
+          823,
+          829,
+          831,
+          838,
+          845,
+          848,
+          852,
+          857,
+          861,
+          864,
+          868,
+          877,
+          884,
+          889,
+          893,
+          899,
+          910,
+          915,
+          923,
+          929,
+          933,
+          941,
+          954,
+          961,
+          971,
+          975,
+          980,
+          989,
+          993,
+          1003,
+          1007,
+          1014,
+          1022,
+          1029,
+          1037,
+          1046,
+          1050,
+          1056,
+          1060,
+          1062,
+          1078,
+          1084,
+          1089,
+          1095,
+          1097,
+          1104,
+          1113,
+          1123,
+          1126,
+          1132,
+          1137,
+          1141,
+          1144,
+          1147,
+          1158,
+          1161,
+          1167,
+          1175,
+          1181,
+          1186,
+          1190,
+          1192,
+          1206,
+          1215,
+          1223,
+          1228,
+          1231,
+          1242,
+          1246,
+          1259,
+          1269,
+          1278,
+          1282,
+          1285,
+          1293,
+          1297,
+          1306,
+          1314,
+          1318,
+          1326,
+          1332,
+          1335,
+          1344,
+          1348,
+          1356,
+          1360,
+          1365,
+          1371,
+          1377,
+          1382,
+          1386,
+          1393,
+          1400,
+          1410,
+          1420,
+          1426,
+          1436,
+          1441,
+          1447,
+          1459,
+          1466,
+          1470,
+          1476,
+          1483,
+          1487,
+          1495,
+          1504,
+          1508,
+          1515,
+          1518,
+          1522,
+          1529,
+          1540
+        ],
+        "wentBackToEmpty": false
+      },
+      "extraModelCalls": 1,
+      "extraHttpRequests": 1,
+      "totals": {
+        "httpRequests": 2,
+        "modelCalls": 2,
+        "cacheHits": 0
+      },
+      "serverCalls": [
+        {
+          "n": 1,
+          "ticketId": "T-1001",
+          "startedAt": 990456,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 55,
+          "endedAt": 993752
+        },
+        {
+          "n": 2,
+          "ticketId": "T-1001",
+          "startedAt": 1063872,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 57,
+          "endedAt": 1067169
+        }
+      ],
+      "usage": [
+        {
+          "ticketId": "T-1001",
+          "at": 993752,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        },
+        {
+          "ticketId": "T-1001",
+          "at": 1067169,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        }
+      ]
+    },
+    {
+      "suite": "t4-revisit-70s",
+      "name": "swr-default-run5",
+      "savedAt": "2026-12-19T14:12:41.380Z",
+      "lib": "swr",
+      "config": "default",
+      "run": 5,
+      "waitMs": 70000,
+      "mode": "mock",
+      "serverCache": false,
+      "firstVisit": {
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3334
+        },
+        "state": "full",
+        "length": 770,
+        "timeToFullTextMs": 3247,
+        "httpRequests": 1,
+        "modelCalls": 1
+      },
+      "modelCallsDuringWait": 0,
+      "revisit": {
+        "firstCommitLength": 770,
+        "stateAtFirstCommit": "full",
+        "settled": {
+          "reason": "quiet",
+          "waitedMs": 4289
+        },
+        "finalState": "longer-than-full",
+        "finalLength": 1540,
+        "referenceLength": 770,
+        "finalEqualsFirstVisit": false,
+        "timeToFullTextMs": 3263.100000023842,
+        "timeToFirstChunkMs": 0.6000000238418579,
+        "textLengthSequence": [
+          770,
+          779,
+          783,
+          792,
+          800,
+          802,
+          810,
+          815,
+          823,
+          829,
+          831,
+          838,
+          845,
+          848,
+          852,
+          857,
+          861,
+          864,
+          868,
+          877,
+          884,
+          889,
+          893,
+          899,
+          910,
+          915,
+          923,
+          929,
+          933,
+          941,
+          954,
+          961,
+          971,
+          975,
+          980,
+          989,
+          993,
+          1003,
+          1007,
+          1014,
+          1022,
+          1029,
+          1037,
+          1046,
+          1050,
+          1056,
+          1060,
+          1062,
+          1078,
+          1084,
+          1089,
+          1095,
+          1097,
+          1104,
+          1113,
+          1123,
+          1126,
+          1132,
+          1137,
+          1141,
+          1144,
+          1147,
+          1158,
+          1161,
+          1167,
+          1175,
+          1181,
+          1186,
+          1190,
+          1192,
+          1206,
+          1215,
+          1223,
+          1228,
+          1231,
+          1242,
+          1246,
+          1259,
+          1269,
+          1278,
+          1282,
+          1285,
+          1293,
+          1297,
+          1306,
+          1314,
+          1318,
+          1326,
+          1332,
+          1335,
+          1344,
+          1348,
+          1356,
+          1360,
+          1365,
+          1371,
+          1377,
+          1382,
+          1386,
+          1393,
+          1400,
+          1410,
+          1420,
+          1426,
+          1436,
+          1441,
+          1447,
+          1459,
+          1466,
+          1470,
+          1476,
+          1483,
+          1487,
+          1495,
+          1504,
+          1508,
+          1515,
+          1518,
+          1522,
+          1529,
+          1540
+        ],
+        "wentBackToEmpty": false
+      },
+      "extraModelCalls": 1,
+      "extraHttpRequests": 1,
+      "totals": {
+        "httpRequests": 2,
+        "modelCalls": 2,
+        "cacheHits": 0
+      },
+      "serverCalls": [
+        {
+          "n": 1,
+          "ticketId": "T-1001",
+          "startedAt": 1068602,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 55,
+          "endedAt": 1071900
+        },
+        {
+          "n": 2,
+          "ticketId": "T-1001",
+          "startedAt": 1142020,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 55,
+          "endedAt": 1145329
+        }
+      ],
+      "usage": [
+        {
+          "ticketId": "T-1001",
+          "at": 1071901,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        },
+        {
+          "ticketId": "T-1001",
+          "at": 1145330,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        }
+      ]
+    },
+    {
+      "suite": "t4-revisit-70s",
+      "name": "swr-workaround-default-run1",
+      "savedAt": "2026-12-19T14:20:25.804Z",
+      "lib": "swr-workaround",
+      "config": "default",
+      "run": 1,
+      "waitMs": 70000,
+      "mode": "mock",
+      "serverCache": false,
+      "firstVisit": {
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3331
+        },
+        "state": "full",
+        "length": 770,
+        "timeToFullTextMs": 3251.300000011921,
+        "httpRequests": 1,
+        "modelCalls": 1
+      },
+      "modelCallsDuringWait": 0,
+      "revisit": {
+        "firstCommitLength": 770,
+        "stateAtFirstCommit": "full",
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3
+        },
+        "finalState": "full",
+        "finalLength": 770,
+        "referenceLength": 770,
+        "finalEqualsFirstVisit": true,
+        "timeToFullTextMs": 0.800000011920929,
+        "timeToFirstChunkMs": 0.800000011920929,
+        "textLengthSequence": [
+          770
+        ],
+        "wentBackToEmpty": false
+      },
+      "extraModelCalls": 0,
+      "extraHttpRequests": 0,
+      "totals": {
+        "httpRequests": 1,
+        "modelCalls": 1,
+        "cacheHits": 0
+      },
+      "serverCalls": [
+        {
+          "n": 1,
+          "ticketId": "T-1001",
+          "startedAt": 1537333,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 56,
+          "endedAt": 1540634
+        }
+      ],
+      "usage": [
+        {
+          "ticketId": "T-1001",
+          "at": 1540635,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        }
+      ]
+    },
+    {
+      "suite": "t4-revisit-70s",
+      "name": "swr-workaround-default-run2",
+      "savedAt": "2026-12-19T14:21:39.634Z",
+      "lib": "swr-workaround",
+      "config": "default",
+      "run": 2,
+      "waitMs": 70000,
+      "mode": "mock",
+      "serverCache": false,
+      "firstVisit": {
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3305
+        },
+        "state": "full",
+        "length": 770,
+        "timeToFullTextMs": 3250.5,
+        "httpRequests": 1,
+        "modelCalls": 1
+      },
+      "modelCallsDuringWait": 0,
+      "revisit": {
+        "firstCommitLength": 770,
+        "stateAtFirstCommit": "full",
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 4
+        },
+        "finalState": "full",
+        "finalLength": 770,
+        "referenceLength": 770,
+        "finalEqualsFirstVisit": true,
+        "timeToFullTextMs": 0.699999988079071,
+        "timeToFirstChunkMs": 0.699999988079071,
+        "textLengthSequence": [
+          770
+        ],
+        "wentBackToEmpty": false
+      },
+      "extraModelCalls": 0,
+      "extraHttpRequests": 0,
+      "totals": {
+        "httpRequests": 1,
+        "modelCalls": 1,
+        "cacheHits": 0
+      },
+      "serverCalls": [
+        {
+          "n": 1,
+          "ticketId": "T-1001",
+          "startedAt": 1611197,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 55,
+          "endedAt": 1614496
+        }
+      ],
+      "usage": [
+        {
+          "ticketId": "T-1001",
+          "at": 1614496,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        }
+      ]
+    },
+    {
+      "suite": "t4-revisit-70s",
+      "name": "swr-workaround-default-run3",
+      "savedAt": "2026-12-19T14:22:53.447Z",
+      "lib": "swr-workaround",
+      "config": "default",
+      "run": 3,
+      "waitMs": 70000,
+      "mode": "mock",
+      "serverCache": false,
+      "firstVisit": {
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3312
+        },
+        "state": "full",
+        "length": 770,
+        "timeToFullTextMs": 3238.5,
+        "httpRequests": 1,
+        "modelCalls": 1
+      },
+      "modelCallsDuringWait": 0,
+      "revisit": {
+        "firstCommitLength": 770,
+        "stateAtFirstCommit": "full",
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 4
+        },
+        "finalState": "full",
+        "finalLength": 770,
+        "referenceLength": 770,
+        "finalEqualsFirstVisit": true,
+        "timeToFullTextMs": 0.8999999761581421,
+        "timeToFirstChunkMs": 0.8999999761581421,
+        "textLengthSequence": [
+          770
+        ],
+        "wentBackToEmpty": false
+      },
+      "extraModelCalls": 0,
+      "extraHttpRequests": 0,
+      "totals": {
+        "httpRequests": 1,
+        "modelCalls": 1,
+        "cacheHits": 0
+      },
+      "serverCalls": [
+        {
+          "n": 1,
+          "ticketId": "T-1001",
+          "startedAt": 1685010,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 55,
+          "endedAt": 1688297
+        }
+      ],
+      "usage": [
+        {
+          "ticketId": "T-1001",
+          "at": 1688298,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        }
+      ]
+    },
+    {
+      "suite": "t4-revisit-70s",
+      "name": "swr-workaround-default-run4",
+      "savedAt": "2026-12-19T14:24:07.262Z",
+      "lib": "swr-workaround",
+      "config": "default",
+      "run": 4,
+      "waitMs": 70000,
+      "mode": "mock",
+      "serverCache": false,
+      "firstVisit": {
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3301
+        },
+        "state": "full",
+        "length": 770,
+        "timeToFullTextMs": 3245.100000023842,
+        "httpRequests": 1,
+        "modelCalls": 1
+      },
+      "modelCallsDuringWait": 0,
+      "revisit": {
+        "firstCommitLength": 770,
+        "stateAtFirstCommit": "full",
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3
+        },
+        "finalState": "full",
+        "finalLength": 770,
+        "referenceLength": 770,
+        "finalEqualsFirstVisit": true,
+        "timeToFullTextMs": 0.8999999761581421,
+        "timeToFirstChunkMs": 0.8999999761581421,
+        "textLengthSequence": [
+          770
+        ],
+        "wentBackToEmpty": false
+      },
+      "extraModelCalls": 0,
+      "extraHttpRequests": 0,
+      "totals": {
+        "httpRequests": 1,
+        "modelCalls": 1,
+        "cacheHits": 0
+      },
+      "serverCalls": [
+        {
+          "n": 1,
+          "ticketId": "T-1001",
+          "startedAt": 1758823,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 53,
+          "endedAt": 1762118
+        }
+      ],
+      "usage": [
+        {
+          "ticketId": "T-1001",
+          "at": 1762119,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        }
+      ]
+    },
+    {
+      "suite": "t4-revisit-70s",
+      "name": "swr-workaround-default-run5",
+      "savedAt": "2026-12-19T14:25:21.141Z",
+      "lib": "swr-workaround",
+      "config": "default",
+      "run": 5,
+      "waitMs": 70000,
+      "mode": "mock",
+      "serverCache": false,
+      "firstVisit": {
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 3349
+        },
+        "state": "full",
+        "length": 770,
+        "timeToFullTextMs": 3249.600000023842,
+        "httpRequests": 1,
+        "modelCalls": 1
+      },
+      "modelCallsDuringWait": 0,
+      "revisit": {
+        "firstCommitLength": 770,
+        "stateAtFirstCommit": "full",
+        "settled": {
+          "reason": "full-text",
+          "waitedMs": 4
+        },
+        "finalState": "full",
+        "finalLength": 770,
+        "referenceLength": 770,
+        "finalEqualsFirstVisit": true,
+        "timeToFullTextMs": 0.800000011920929,
+        "timeToFirstChunkMs": 0.800000011920929,
+        "textLengthSequence": [
+          770
+        ],
+        "wentBackToEmpty": false
+      },
+      "extraModelCalls": 0,
+      "extraHttpRequests": 0,
+      "totals": {
+        "httpRequests": 1,
+        "modelCalls": 1,
+        "cacheHits": 0
+      },
+      "serverCalls": [
+        {
+          "n": 1,
+          "ticketId": "T-1001",
+          "startedAt": 1832653,
+          "outcome": "completed",
+          "chunks": 120,
+          "chunksAfterAbort": 0,
+          "firstChunkMs": 56,
+          "endedAt": 1835949
+        }
+      ],
+      "usage": [
+        {
+          "ticketId": "T-1001",
+          "at": 1835949,
+          "totalUsage": {
+            "inputTokens": 0,
+            "inputTokenDetails": {
+              "noCacheTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            },
+            "outputTokens": 120,
+            "outputTokenDetails": {
+              "textTokens": 120,
+              "reasoningTokens": 0
+            },
+            "totalTokens": 120
+          }
+        }
+      ]
+    }
+  ]
+}

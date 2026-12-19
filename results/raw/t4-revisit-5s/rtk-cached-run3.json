@@ -1,0 +1,80 @@
+{
+  "suite": "t4-revisit-5s",
+  "name": "rtk-cached-run3",
+  "savedAt": "2026-12-19T13:50:09.593Z",
+  "lib": "rtk",
+  "config": "cached",
+  "run": 3,
+  "waitMs": 5000,
+  "mode": "mock",
+  "serverCache": false,
+  "firstVisit": {
+    "settled": {
+      "reason": "full-text",
+      "waitedMs": 3302
+    },
+    "state": "full",
+    "length": 770,
+    "timeToFullTextMs": 3265,
+    "httpRequests": 1,
+    "modelCalls": 1
+  },
+  "modelCallsDuringWait": 0,
+  "revisit": {
+    "firstCommitLength": 770,
+    "stateAtFirstCommit": "full",
+    "settled": {
+      "reason": "full-text",
+      "waitedMs": 3
+    },
+    "finalState": "full",
+    "finalLength": 770,
+    "referenceLength": 770,
+    "finalEqualsFirstVisit": true,
+    "timeToFullTextMs": 1,
+    "timeToFirstChunkMs": 1,
+    "textLengthSequence": [
+      770
+    ],
+    "wentBackToEmpty": false
+  },
+  "extraModelCalls": 0,
+  "extraHttpRequests": 0,
+  "totals": {
+    "httpRequests": 1,
+    "modelCalls": 1,
+    "cacheHits": 0
+  },
+  "serverCalls": [
+    {
+      "n": 1,
+      "ticketId": "T-1001",
+      "startedAt": 343115,
+      "outcome": "completed",
+      "chunks": 120,
+      "chunksAfterAbort": 0,
+      "firstChunkMs": 54,
+      "endedAt": 346411
+    }
+  ],
+  "usage": [
+    {
+      "ticketId": "T-1001",
+      "at": 346412,
+      "totalUsage": {
+        "inputTokens": 0,
+        "inputTokenDetails": {
+          "noCacheTokens": 0,
+          "cacheReadTokens": 0,
+          "cacheWriteTokens": 0
+        },
+        "outputTokens": 120,
+        "outputTokenDetails": {
+          "textTokens": 120,
+          "reasoningTokens": 0
+        },
+        "totalTokens": 120
+      }
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "fields": {
+    "t2": "serverSawAbort/firstCallOutcomeAfter3s/finalState/extraModelCalls",
+    "t5": "finalShows/modelCalls"
+  },
+  "rows": [
+    {
+      "suite": "t2-cancel",
+      "lib": "rq",
+      "config": "cached",
+      "check": "true/aborted/partial/0",
+      "full": [
+        "true/aborted/partial/0"
+      ],
+      "matches": true
+    },
+    {
+      "suite": "t2-cancel",
+      "lib": "rq",
+      "config": "default",
+      "check": "true/aborted/full/1",
+      "full": [
+        "true/aborted/full/1"
+      ],
+      "matches": true
+    },
+    {
+      "suite": "t2-cancel",
+      "lib": "rtk",
+      "config": "cached",
+      "check": "false/completed/full/0",
+      "full": [
+        "false/completed/full/0"
+      ],
+      "matches": true
+    },
+    {
+      "suite": "t2-cancel",
+      "lib": "rtk",
+      "config": "default",
+      "check": "false/completed/full/0",
+      "full": [
+        "false/completed/full/0"
+      ],
+      "matches": true
+    },
+    {
+      "suite": "t2-cancel",
+      "lib": "swr",
+      "config": "cached",
+      "check": "true/aborted/longer-than-full/1",
+      "full": [
+        "true/aborted/longer-than-full/1"
+      ],
+      "matches": true
+    },
+    {
+      "suite": "t2-cancel",
+      "lib": "swr",
+      "config": "default",
+      "check": "true/aborted/longer-than-full/1",
+      "full": [
+        "true/aborted/longer-than-full/1"
+      ],
+      "matches": true
+    },
+    {
+      "suite": "t2-cancel",
+      "lib": "swr-workaround",
+      "config": "default",
+      "check": "true/aborted/full/1",
+      "full": [
+        "true/aborted/full/1"
+      ],
+      "matches": true
+    },
+    {
+      "suite": "t5-errors",
+      "lib": "rq",
+      "config": "cached",
+      "check": "error + partial text/4",
+      "full": [
+        "error + partial text/4"
+      ],
+      "matches": true
+    },
+    {
+      "suite": "t5-errors",
+      "lib": "rq",
+      "config": "default",
+      "check": "error + partial text/4",
+      "full": [
+        "error + partial text/4"
+      ],
+      "matches": true
+    },
+    {
+      "suite": "t5-errors",
+      "lib": "rtk",
+      "config": "cached",
+      "check": "partial text only/1",
+      "full": [
+        "partial text only/1"
+      ],
+      "matches": true
+    },
+    {
+      "suite": "t5-errors",
+      "lib": "rtk",
+      "config": "default",
+      "check": "partial text only/1",
+      "full": [
+        "partial text only/1"
+      ],
+      "matches": true
+    },
+    {
+      "suite": "t5-errors",
+      "lib": "swr",
+      "config": "cached",
+      "check": "error + partial text/1",
+      "full": [
+        "error + partial text/1"
+      ],
+      "matches": true
+    },
+    {
+      "suite": "t5-errors",
+      "lib": "swr",
+      "config": "default",
+      "check": "error + partial text/1",
+      "full": [
+        "error + partial text/1"
+      ],
+      "matches": true
+    },
+    {
+      "suite": "t5-errors",
+      "lib": "swr-workaround",
+      "config": "default",
+      "check": "error + partial text/1",
+      "full": [
+        "error + partial text/1"
+      ],
+      "matches": true
+    }
+  ]
+}

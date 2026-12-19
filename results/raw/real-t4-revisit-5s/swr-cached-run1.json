@@ -1,0 +1,234 @@
+{
+  "suite": "real-t4-revisit-5s",
+  "name": "swr-cached-run1",
+  "savedAt": "2026-12-19T13:39:04.553Z",
+  "lib": "swr",
+  "config": "cached",
+  "run": 1,
+  "waitMs": 5000,
+  "mode": "real",
+  "serverCache": false,
+  "firstVisit": {
+    "settled": {
+      "reason": "quiet",
+      "waitedMs": 2928
+    },
+    "state": "non-empty",
+    "length": 581,
+    "timeToFullTextMs": 1878.3999999761581,
+    "httpRequests": 1,
+    "modelCalls": 1
+  },
+  "modelCallsDuringWait": 0,
+  "revisit": {
+    "firstCommitLength": 581,
+    "stateAtFirstCommit": "full",
+    "settled": {
+      "reason": "quiet",
+      "waitedMs": 3472
+    },
+    "finalState": "non-empty",
+    "finalLength": 1236,
+    "referenceLength": 581,
+    "finalEqualsFirstVisit": false,
+    "timeToFullTextMs": 2477.599999964237,
+    "timeToFirstChunkMs": 0.8999999761581421,
+    "textLengthSequence": [
+      581,
+      599,
+      613,
+      638,
+      660,
+      681,
+      686,
+      701,
+      708,
+      735,
+      765,
+      768,
+      780,
+      784,
+      802,
+      821,
+      851,
+      874,
+      879,
+      890,
+      918,
+      933,
+      939,
+      958,
+      987,
+      1009,
+      1026,
+      1055,
+      1086,
+      1102,
+      1126,
+      1147,
+      1165,
+      1182,
+      1209,
+      1210,
+      1220,
+      1235,
+      1236
+    ],
+    "wentBackToEmpty": false
+  },
+  "extraModelCalls": 1,
+  "extraHttpRequests": 1,
+  "totals": {
+    "httpRequests": 2,
+    "modelCalls": 2,
+    "cacheHits": 0
+  },
+  "serverCalls": [
+    {
+      "n": 1,
+      "ticketId": "T-1001",
+      "startedAt": 40760,
+      "outcome": "completed",
+      "chunks": 107,
+      "chunksAfterAbort": 0,
+      "firstChunkMs": 662,
+      "endedAt": 42659
+    },
+    {
+      "n": 2,
+      "ticketId": "T-1001",
+      "startedAt": 48746,
+      "outcome": "completed",
+      "chunks": 121,
+      "chunksAfterAbort": 0,
+      "firstChunkMs": 1042,
+      "endedAt": 51249
+    }
+  ],
+  "usage": [
+    {
+      "ticketId": "T-1001",
+      "at": 42659,
+      "totalUsage": {
+        "inputTokens": 245,
+        "inputTokenDetails": {
+          "noCacheTokens": 245,
+          "cacheReadTokens": 0,
+          "cacheWriteTokens": 0
+        },
+        "outputTokens": 107,
+        "outputTokenDetails": {
+          "textTokens": 107,
+          "reasoningTokens": 0
+        },
+        "totalTokens": 352,
+        "raw": {
+          "prompt_tokens": 245,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "completion_tokens": 107,
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          },
+          "total_tokens": 352,
+          "cost": 0.00010095,
+          "cost_details": {
+            "upstream_inference_cost": 0.00010095,
+            "upstream_inference_prompt_cost": 0.00003675,
+            "upstream_inference_completions_cost": 0.0000642
+          },
+          "is_byok": false
+        }
+      },
+      "providerMetadata": {
+        "openrouter": {
+          "usage": {
+            "promptTokens": 245,
+            "promptTokensDetails": {
+              "cachedTokens": 0
+            },
+            "completionTokens": 107,
+            "completionTokensDetails": {
+              "reasoningTokens": 0
+            },
+            "cost": 0.00010095,
+            "totalTokens": 352,
+            "costDetails": {
+              "upstreamInferenceCost": 0.00010095
+            }
+          },
+          "provider": "OpenAI",
+          "reasoning_details": []
+        }
+      }
+    },
+    {
+      "ticketId": "T-1001",
+      "at": 51250,
+      "totalUsage": {
+        "inputTokens": 245,
+        "inputTokenDetails": {
+          "noCacheTokens": 245,
+          "cacheReadTokens": 0,
+          "cacheWriteTokens": 0
+        },
+        "outputTokens": 121,
+        "outputTokenDetails": {
+          "textTokens": 121,
+          "reasoningTokens": 0
+        },
+        "totalTokens": 366,
+        "raw": {
+          "prompt_tokens": 245,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "completion_tokens": 121,
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          },
+          "total_tokens": 366,
+          "cost": 0.00010935,
+          "cost_details": {
+            "upstream_inference_cost": 0.00010935,
+            "upstream_inference_prompt_cost": 0.00003675,
+            "upstream_inference_completions_cost": 0.0000726
+          },
+          "is_byok": false
+        }
+      },
+      "providerMetadata": {
+        "openrouter": {
+          "usage": {
+            "promptTokens": 245,
+            "promptTokensDetails": {
+              "cachedTokens": 0
+            },
+            "completionTokens": 121,
+            "completionTokensDetails": {
+              "reasoningTokens": 0
+            },
+            "cost": 0.00010935,
+            "totalTokens": 366,
+            "costDetails": {
+              "upstreamInferenceCost": 0.00010935
+            }
+          },
+          "provider": "OpenAI",
+          "reasoning_details": []
+        }
+      }
+    }
+  ]
+}

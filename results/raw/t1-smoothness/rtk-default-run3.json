@@ -1,0 +1,33 @@
+{
+  "suite": "t1-smoothness",
+  "name": "rtk-default-run3",
+  "savedAt": "2026-12-19T12:12:32.810Z",
+  "lib": "rtk",
+  "config": "default",
+  "run": 3,
+  "settled": {
+    "reason": "full-text",
+    "waitedMs": 3257
+  },
+  "timeToFirstChunkMs": 60.89999997615814,
+  "timeToFullTextMs": 3253.300000011921,
+  "profilerCommits": 123,
+  "textChanges": 121,
+  "finalState": "full",
+  "finalLength": 770,
+  "expectedLength": 770,
+  "httpRequests": 1,
+  "modelCalls": 1,
+  "serverCalls": [
+    {
+      "n": 1,
+      "ticketId": "T-1001",
+      "startedAt": 101611,
+      "outcome": "completed",
+      "chunks": 120,
+      "chunksAfterAbort": 0,
+      "firstChunkMs": 54,
+      "endedAt": 104911
+    }
+  ]
+}

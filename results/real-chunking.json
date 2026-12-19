@@ -1,0 +1,20 @@
+{
+  "rows": [
+    {
+      "source": "mock (t1-smoothness, rq default, run 1)",
+      "serverChunks": 120,
+      "panelTextChanges": 121,
+      "firstChunkMs": 56,
+      "callDurationMs": 3339,
+      "finalLength": 770
+    },
+    {
+      "source": "real (real-t3-double, rq default, run 1, openai/gpt-4o-mini)",
+      "serverChunks": 117,
+      "panelTextChanges": 38,
+      "firstChunkMs": 5964,
+      "callDurationMs": 7447,
+      "finalLength": 636
+    }
+  ]
+}

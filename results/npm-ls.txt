@@ -1,0 +1,21 @@
+stream-once@ /Users/marvelken-anele/Documents/streaming-ai-res/stream-once
+├── @hono/node-server@2.1.13
+├── @openrouter/ai-sdk-provider@3.1.0
+├── @playwright/test@1.66.1
+├── @reduxjs/toolkit@2.16.0
+├── @tanstack/react-query@5.108.9
+├── @types/node@26.6.12
+├── @types/react-dom@19.3.0
+├── @types/react@19.3.4
+├── @vitejs/plugin-react@6.3.1
+├── ai@7.1.15
+├── hono@5.0.3
+├── react-dom@19.3.1
+├── react-redux@9.3.1
+├── react@19.3.1
+├── swr@2.5.1
+├── tsx@4.23.16
+├── typescript@7.1.2
+├── vite@8.4.4
+└── zod@4.6.7
+

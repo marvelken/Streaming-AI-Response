@@ -1,0 +1,51 @@
+{
+  "suite": "t2-cancel",
+  "name": "rq-cached-run4",
+  "savedAt": "2026-12-19T13:41:38.176Z",
+  "lib": "rq",
+  "config": "cached",
+  "run": 4,
+  "textLengthAtBack": 107,
+  "serverSawAbort": true,
+  "modelCallsAborted": 1,
+  "chunksSentBeforeAbort": 20,
+  "firstCallOutcomeAfter3s": "aborted",
+  "firstCallChunks": 20,
+  "streamKeptRunningInBackground": false,
+  "modelCallsBeforeReopen": 1,
+  "reopen": {
+    "stateRightAfterClick": "partial",
+    "firstCommitLength": 114,
+    "stateAtFirstCommit": "partial-or-other",
+    "settled": {
+      "reason": "quiet",
+      "waitedMs": 1046
+    },
+    "finalState": "partial",
+    "finalLength": 114,
+    "expectedLength": 770,
+    "timeToFullTextMs": 0.9000000357627869,
+    "textLengthSequence": [
+      114
+    ],
+    "wentBackToEmpty": false
+  },
+  "extraModelCallsAfterReopen": 0,
+  "extraHttpRequestsAfterReopen": 0,
+  "totals": {
+    "httpRequests": 1,
+    "modelCalls": 1
+  },
+  "serverCalls": [
+    {
+      "n": 1,
+      "ticketId": "T-1001",
+      "startedAt": 51251,
+      "outcome": "aborted",
+      "chunks": 20,
+      "chunksAfterAbort": 0,
+      "firstChunkMs": 56,
+      "endedAt": 51845
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "suite": "t2-cancel",
+  "name": "rtk-default-run4",
+  "savedAt": "2026-12-19T13:43:54.027Z",
+  "lib": "rtk",
+  "config": "default",
+  "run": 4,
+  "textLengthAtBack": 114,
+  "serverSawAbort": false,
+  "modelCallsAborted": 0,
+  "chunksSentBeforeAbort": 0,
+  "firstCallOutcomeAfter3s": "completed",
+  "firstCallChunks": 120,
+  "streamKeptRunningInBackground": true,
+  "modelCallsBeforeReopen": 1,
+  "reopen": {
+    "stateRightAfterClick": "full",
+    "firstCommitLength": 770,
+    "stateAtFirstCommit": "full",
+    "settled": {
+      "reason": "full-text",
+      "waitedMs": 3
+    },
+    "finalState": "full",
+    "finalLength": 770,
+    "expectedLength": 770,
+    "timeToFullTextMs": 1.100000023841858,
+    "textLengthSequence": [
+      770
+    ],
+    "wentBackToEmpty": false
+  },
+  "extraModelCallsAfterReopen": 0,
+  "extraHttpRequestsAfterReopen": 0,
+  "totals": {
+    "httpRequests": 1,
+    "modelCalls": 1
+  },
+  "serverCalls": [
+    {
+      "n": 1,
+      "ticketId": "T-1001",
+      "startedAt": 188126,
+      "outcome": "completed",
+      "chunks": 120,
+      "chunksAfterAbort": 0,
+      "firstChunkMs": 56,
+      "endedAt": 191451
+    }
+  ]
+}

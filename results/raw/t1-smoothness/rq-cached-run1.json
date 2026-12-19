@@ -1,0 +1,33 @@
+{
+  "suite": "t1-smoothness",
+  "name": "rq-cached-run1",
+  "savedAt": "2026-12-19T12:11:11.254Z",
+  "lib": "rq",
+  "config": "cached",
+  "run": 1,
+  "settled": {
+    "reason": "full-text",
+    "waitedMs": 3280
+  },
+  "timeToFirstChunkMs": 61,
+  "timeToFullTextMs": 3268.300000011921,
+  "profilerCommits": 122,
+  "textChanges": 121,
+  "finalState": "full",
+  "finalLength": 770,
+  "expectedLength": 770,
+  "httpRequests": 1,
+  "modelCalls": 1,
+  "serverCalls": [
+    {
+      "n": 1,
+      "ticketId": "T-1001",
+      "startedAt": 20029,
+      "outcome": "completed",
+      "chunks": 120,
+      "chunksAfterAbort": 0,
+      "firstChunkMs": 55,
+      "endedAt": 23345
+    }
+  ]
+}

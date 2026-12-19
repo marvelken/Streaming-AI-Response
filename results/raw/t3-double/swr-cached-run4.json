@@ -1,0 +1,58 @@
+{
+  "suite": "t3-double",
+  "name": "swr-cached-run4",
+  "savedAt": "2026-12-19T12:19:56.218Z",
+  "lib": "swr",
+  "config": "cached",
+  "run": 4,
+  "settled": {
+    "reason": "full-text",
+    "waitedMs": 3290
+  },
+  "mode": "mock",
+  "panels": 2,
+  "bothPanelsSameText": true,
+  "panelStates": [
+    "full",
+    "full"
+  ],
+  "panelLengths": [
+    770,
+    770
+  ],
+  "profilerCommits": 242,
+  "httpRequests": 1,
+  "modelCalls": 1,
+  "serverCalls": [
+    {
+      "n": 1,
+      "ticketId": "T-1001",
+      "startedAt": 68869,
+      "outcome": "completed",
+      "chunks": 120,
+      "chunksAfterAbort": 0,
+      "firstChunkMs": 55,
+      "endedAt": 72178
+    }
+  ],
+  "usage": [
+    {
+      "ticketId": "T-1001",
+      "at": 72178,
+      "totalUsage": {
+        "inputTokens": 0,
+        "inputTokenDetails": {
+          "noCacheTokens": 0,
+          "cacheReadTokens": 0,
+          "cacheWriteTokens": 0
+        },
+        "outputTokens": 120,
+        "outputTokenDetails": {
+          "textTokens": 120,
+          "reasoningTokens": 0
+        },
+        "totalTokens": 120
+      }
+    }
+  ]
+}

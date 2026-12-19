@@ -1,0 +1,33 @@
+{
+  "suite": "t1-smoothness",
+  "name": "swr-default-run3",
+  "savedAt": "2026-12-19T12:11:37.174Z",
+  "lib": "swr",
+  "config": "default",
+  "run": 3,
+  "settled": {
+    "reason": "full-text",
+    "waitedMs": 3272
+  },
+  "timeToFirstChunkMs": 61.39999997615814,
+  "timeToFullTextMs": 3238.899999976158,
+  "profilerCommits": 121,
+  "textChanges": 121,
+  "finalState": "full",
+  "finalLength": 770,
+  "expectedLength": 770,
+  "httpRequests": 1,
+  "modelCalls": 1,
+  "serverCalls": [
+    {
+      "n": 1,
+      "ticketId": "T-1001",
+      "startedAt": 45962,
+      "outcome": "completed",
+      "chunks": 120,
+      "chunksAfterAbort": 0,
+      "firstChunkMs": 56,
+      "endedAt": 49251
+    }
+  ]
+}

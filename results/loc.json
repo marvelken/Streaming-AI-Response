@@ -1,0 +1,61 @@
+{
+  "method": "non-blank lines that are not // or /* */ comments, per file",
+  "folders": {
+    "rq": {
+      "files": {
+        "web/src/rq/SummaryPanel.tsx": 11,
+        "web/src/rq/main.tsx": 16,
+        "web/src/rq/useSummary.ts": 24
+      },
+      "total": 51,
+      "totalWithoutArrayVariant": 36
+    },
+    "swr": {
+      "files": {
+        "web/src/swr/SummaryPanel.tsx": 14,
+        "web/src/swr/main.tsx": 11,
+        "web/src/swr/useSummary.ts": 20,
+        "web/src/swr/useSummaryCached.ts": 28
+      },
+      "total": 73,
+      "totalWithoutWorkaround": 36
+    },
+    "rtk": {
+      "files": {
+        "web/src/rtk/SummaryPanel.tsx": 7,
+        "web/src/rtk/api.ts": 32,
+        "web/src/rtk/main.tsx": 11,
+        "web/src/rtk/store.ts": 6
+      },
+      "total": 56
+    },
+    "baseline": {
+      "files": {
+        "web/src/baseline/main.tsx": 23
+      },
+      "total": 23
+    },
+    "shared": {
+      "files": {
+        "web/src/shared/Dashboard.tsx": 47,
+        "web/src/shared/SummaryView.tsx": 29,
+        "web/src/shared/instrument.ts": 40,
+        "web/src/shared/readTextStream.ts": 23,
+        "web/src/shared/tickets.ts": 1
+      },
+      "total": 140
+    }
+  },
+  "swrWorkaroundExtra": {
+    "web/src/swr/useSummaryCached.ts": 28,
+    "web/src/swr/SummaryPanel.tsx (SummaryPanelWorkaround + its import)": 5,
+    "web/src/swr/main.tsx (lines mentioning the workaround)": 4,
+    "total": 37
+  },
+  "rqArrayVariantExtra": {
+    "web/src/rq/useSummary.ts (useSummaryChunks)": 8,
+    "web/src/rq/SummaryPanel.tsx (SummaryPanelChunks)": 4,
+    "web/src/rq/main.tsx (lines mentioning the array variant)": 3,
+    "total": 15
+  }
+}

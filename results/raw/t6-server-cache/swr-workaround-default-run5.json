@@ -1,0 +1,80 @@
+{
+  "suite": "t6-server-cache",
+  "name": "swr-workaround-default-run5",
+  "savedAt": "2026-12-19T14:40:57.938Z",
+  "lib": "swr-workaround",
+  "config": "default",
+  "run": 5,
+  "waitMs": 5000,
+  "mode": "mock",
+  "serverCache": true,
+  "firstVisit": {
+    "settled": {
+      "reason": "full-text",
+      "waitedMs": 3320
+    },
+    "state": "full",
+    "length": 770,
+    "timeToFullTextMs": 3259.399999976158,
+    "httpRequests": 1,
+    "modelCalls": 1
+  },
+  "modelCallsDuringWait": 0,
+  "revisit": {
+    "firstCommitLength": 770,
+    "stateAtFirstCommit": "full",
+    "settled": {
+      "reason": "full-text",
+      "waitedMs": 3
+    },
+    "finalState": "full",
+    "finalLength": 770,
+    "referenceLength": 770,
+    "finalEqualsFirstVisit": true,
+    "timeToFullTextMs": 0.800000011920929,
+    "timeToFirstChunkMs": 0.800000011920929,
+    "textLengthSequence": [
+      770
+    ],
+    "wentBackToEmpty": false
+  },
+  "extraModelCalls": 0,
+  "extraHttpRequests": 0,
+  "totals": {
+    "httpRequests": 1,
+    "modelCalls": 1,
+    "cacheHits": 0
+  },
+  "serverCalls": [
+    {
+      "n": 1,
+      "ticketId": "T-1001",
+      "startedAt": 144903,
+      "outcome": "completed",
+      "chunks": 120,
+      "chunksAfterAbort": 0,
+      "firstChunkMs": 54,
+      "endedAt": 148210
+    }
+  ],
+  "usage": [
+    {
+      "ticketId": "T-1001",
+      "at": 148211,
+      "totalUsage": {
+        "inputTokens": 0,
+        "inputTokenDetails": {
+          "noCacheTokens": 0,
+          "cacheReadTokens": 0,
+          "cacheWriteTokens": 0
+        },
+        "outputTokens": 120,
+        "outputTokenDetails": {
+          "textTokens": 120,
+          "reasoningTokens": 0
+        },
+        "totalTokens": 120
+      }
+    }
+  ]
+}
