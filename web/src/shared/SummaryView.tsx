@@ -1,5 +1,5 @@
 import { useLayoutEffect } from 'react';
-import { markError, markText } from './instrument.ts';
+import { double, markError, markText } from './instrument.ts';
 
 type Props = { panel: number; text: string; error?: unknown; streaming?: boolean };
 
@@ -11,21 +11,30 @@ export function SummaryView({ panel, text, error, streaming }: Props) {
     if (message) markError(panel, message);
   }, [panel, message]);
   return (
-    <section className="summary" data-testid="summary-panel" data-panel={panel}>
-      <h3>
-        AI summary {streaming ? <small data-testid="summary-streaming">(streaming)</small> : null}
-      </h3>
+    <section className="summary" data-testid="summary-panel" data-panel={panel} aria-live="polite" aria-busy={streaming || undefined}>
+      <div className="summary-head">
+        <h3>AI summary{double ? `, panel ${panel + 1}` : ''}</h3>
+        {streaming ? (
+          <small className="status streaming" data-testid="summary-streaming">
+            Writing
+          </small>
+        ) : null}
+      </div>
       {message ? (
-        <p role="alert" data-testid="summary-error" style={{ color: '#b00020' }}>
+        <p role="alert" className="summary-error" data-testid="summary-error">
           Error: {message}
         </p>
       ) : null}
       {text ? (
-        <p data-testid="summary-text" style={{ whiteSpace: 'pre-wrap' }}>
-          {text}
-        </p>
+        <div className={`summary-body${streaming ? ' streaming' : ''}`}>
+          <p className="summary-text" data-testid="summary-text">
+            {text}
+          </p>
+        </div>
       ) : !message ? (
-        <p data-testid="summary-empty">Waiting for summary...</p>
+        <p className="summary-empty" data-testid="summary-empty">
+          Waiting for the first words of the summary.
+        </p>
       ) : null}
     </section>
   );
